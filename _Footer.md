@@ -1,1 +1,1 @@
-Conteúdos sobre administração de SQL Server. 
+O conhecimento alimenta Sonhos!  
