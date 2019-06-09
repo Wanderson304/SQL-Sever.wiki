@@ -1,1 +1,1 @@
-O conhecimento alimenta os Sonhos!  
+O conhecimento alimenta os Sonhos!  [LinkedIn](https://www.linkedin.com/in/wanderson-silva-995154105/) [Facebook](https://www.facebook.com/josewanderson.silva) [Medium](https://medium.com/@wandersonsilva_89632) 
