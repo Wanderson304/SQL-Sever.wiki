@@ -1,1 +1,1 @@
-O conhecimento alimenta Sonhos!  
+O conhecimento alimenta os Sonhos!  
