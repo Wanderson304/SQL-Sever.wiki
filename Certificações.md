@@ -1,2 +1,16 @@
 
 Certificações
+
+1 - Database Fundamentals
+
+    Prova 98-364
+
+2 - MCP - Administração de uma infraestrutura de banco de dados SQL 
+
+    Prova 70-764
+
+3 - MCP - Provisionamento de bancos de dados SQL 
+
+    Prova 70-765
+
+Finalizando as duas provas acima você se torna MCSA em Administração de SQL 2016 Database.
