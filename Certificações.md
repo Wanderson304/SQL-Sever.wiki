@@ -13,4 +13,5 @@ Certificações
 
     Prova 70-765
 
-Finalizando as duas provas acima você se torna MCSA em Administração de SQL 2016 Database.
+Finalizando as duas provas acima você se torna MCSA em Administração de SQL 2016 Database.<br>
+Foco na certificação MCP - Administração de uma infraestrutura de banco de dados SQL.
