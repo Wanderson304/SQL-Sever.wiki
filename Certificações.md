@@ -9,6 +9,9 @@ Certificações
 
     Prova 70-764
 
+Avançar nas demais certificações caso consiga uma vaga na área como DBA SQL Junior.<br>
+========================================================== <br>
+
 3 - MCP - Provisionamento de bancos de dados SQL 
 
     Prova 70-765
