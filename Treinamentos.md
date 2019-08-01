@@ -7,3 +7,6 @@
 
 [Highway To Hell](https://www.youtube.com/watch?v=0T9-1PEaeSU&list=PLB1mbTJCM4ROrYa33C-4D4AspWEz7fWRr)
 
+[SQL Server 2017 on Linux](https://docs.microsoft.com/en-us/learn/paths/sql-server-2017-on-linux/) - [Fonte](https://docs.microsoft.com/en-us/learn/browse/) 
+
+
