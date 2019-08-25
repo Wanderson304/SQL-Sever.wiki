@@ -2,6 +2,7 @@
 **Treinamentos**
 
 [Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl)<br>
+Aula 1 - 30:00<br>
 
 [Dicas ara um DBA iniciante](https://www.youtube.com/watch?v=es6nJU0I4Jc&list=PLB1mbTJCM4RP4AjpxGfTG8AYoXLQeWHXw) <br>
 Aula 1 - 00:00<br>
