@@ -62,6 +62,43 @@ DROP INDEX ix_func1;
 -- EXCLUIR FUNÇÃO <br>
 DROP FUNCTION func_salario;
 
+-- EXCLUIR TRIGGER<br>
+DROP TRIGGER trig_func_salario;
+
+-- DDL TRUCANTE - LIMPAR OS DADOS DE UMA TABELA.<br>
+TRUNCATE TABLE CIDADES;
+
+-- DDL TRUCANTE VERIFICANDO<br>
+USE AdventureWorks2012<br>
+
+-- FAZENDO BK EM TABELAS TEMPORARIAS<br>
+-- Inserindo dados da tabela person.Password na tabela temporária #HJTEMP <br>
+SELECT * INTO [#HJTEMP] FROM person.Password<br>
+
+-- Selecionando a tabela temporária.<br>
+select * from #HJTEMP
+
+
+-- ANALISE DE REGISTRO ANTES DO TRUNCATE<br>
+-- EXIBIR TODOS OS REGISTROS<br>
+SELECT count(*) AS AntesTrucanteCount<br>
+FROM person.Password
+GO
+
+-- DDL TRUCANTE APAGAR DADOS DA TABELA<br>
+TRUNCATE TABLE person.Password<br>
+GO
+
+-- VERIFICAR A TABELA APÓS O TRUNCATE<br>
+SELECT COUNT(*) AS DepoisTrucanteCount<br>
+FROM humanresources.JobCandidate
+
+-- POPULANDO A TABELA COM OS DADOS DA TABELA TEMPORÁRIA<br>
+INSERT INTO person.Password<br>
+SELECT * FROM #HJTEMP
+
+
+
 
 
 
