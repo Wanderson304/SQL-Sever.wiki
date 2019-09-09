@@ -5,7 +5,7 @@
 Aula 4 - OK<br>
 
 [Dicas ara um DBA iniciante](https://www.youtube.com/watch?v=es6nJU0I4Jc&list=PLB1mbTJCM4RP4AjpxGfTG8AYoXLQeWHXw) <br>
-Aula 1 - 00:00<br>
+Aula 1 - 10:00<br>
 
 [Highway To Hell](https://www.youtube.com/watch?v=0T9-1PEaeSU&list=PLB1mbTJCM4ROrYa33C-4D4AspWEz7fWRr)
 
