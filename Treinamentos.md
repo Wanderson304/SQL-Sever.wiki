@@ -11,4 +11,6 @@ Aula 1 - 10:00<br>
 
 [SQL Server 2017 on Linux](https://docs.microsoft.com/en-us/learn/paths/sql-server-2017-on-linux/) - [Fonte](https://docs.microsoft.com/en-us/learn/browse/) 
 
+-- Veja os cursos na lista de favoritos do Chrome.
+
 
