@@ -9,3 +9,4 @@ Treinamentos <br>
 **Tutorias e artigos**
 
 [Trabalhando com datas](http://www.macoratti.net/14/06/tsql_tdh1.htm) <br>
+[Criar tabela a partir de uma consulta](https://consultabd.wordpress.com/2014/11/10/criando-tabela-com-select-into/) <br>
