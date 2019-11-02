@@ -1,16 +1,32 @@
 
 **Treinamentos**
 
-[Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl)<br>
+1 - [Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl)<br>
 Aula 4 - OK<br>
 
-[Dicas ara um DBA iniciante](https://www.youtube.com/watch?v=es6nJU0I4Jc&list=PLB1mbTJCM4RP4AjpxGfTG8AYoXLQeWHXw) <br>
+2 - [Dicas ara um DBA iniciante](https://www.youtube.com/watch?v=es6nJU0I4Jc&list=PLB1mbTJCM4RP4AjpxGfTG8AYoXLQeWHXw) <br>
 Aula 1 - 10:00<br>
 
-[Highway To Hell](https://www.youtube.com/watch?v=0T9-1PEaeSU&list=PLB1mbTJCM4ROrYa33C-4D4AspWEz7fWRr)
+3 - [Highway To Hell](https://www.youtube.com/watch?v=0T9-1PEaeSU&list=PLB1mbTJCM4ROrYa33C-4D4AspWEz7fWRr)
 
-[SQL Server 2017 on Linux](https://docs.microsoft.com/en-us/learn/paths/sql-server-2017-on-linux/) - [Fonte](https://docs.microsoft.com/en-us/learn/browse/) 
+4 - [SQL Server 2017 on Linux](https://docs.microsoft.com/en-us/learn/paths/sql-server-2017-on-linux/) - [Fonte](https://docs.microsoft.com/en-us/learn/browse/) 
 
--- Veja os cursos na lista de favoritos do Chrome.
+5 - [Tarefas do Dia a Dia de um DBA - Atividades Diversas](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-atividades-diversas/) <br>
 
+6 - [Tarefas do Dia a Dia de um DBA - Alertas no SQL Server](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-alertas-no-sql-server/) <br>
 
+7 - [Tarefas do Dia a Dia de um DBA - Gerenciamento de Acesso](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-gerenciamento-de-acesso/) <br>
+
+8 - [25 Dicas de Performance no SQL Server - Parte 1](https://cursos.fabriciolima.net/course?courseid=25-dicas-de-performance-no-sql-server-parte-1) <br>
+
+9 - [Tarefas do Dia a Dia de um DBA - Backup e Restore](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-backup-e-restore/) <br>
+
+10 - [+25 Dicas de Performance no SQL Server - Parte 2](https://cursos.fabriciolima.net/course?courseid=temp1) <br>
+
+11 - [PE Parte I - QO, lookup, sort e merge join - 0 PPT Apresentação e agenda do treinamento]() <br>
+
+12 - [PE Parte II Estatísticas I, seeks e scan 0 Agenda Apresentação](https://www.youtube.com/watch?v=I_GxrE4zJVM&list=PL3hmzvdnIMYoOm_iDpRKehoEQUClOkfFR) <br>
+
+13 - [PE Parte III Estatísticas II e spools 0 Agenda e apresentação](https://www.youtube.com/watch?v=GB-Z2Fw-Rx0&list=PL3hmzvdnIMYrx8C_vy5MWuuqF1XrvEs8G) <br>
+
+14 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
