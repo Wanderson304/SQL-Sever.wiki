@@ -4,3 +4,4 @@
 [Fabricio Lima](https://www.fabriciolima.net/blog/)<br>
 [Blog Fabiano](https://blogfabiano.com/)<br>
 [Vitor Faca](https://vfava.wordpress.com/)<br>
+[Dirceu Resende](https://en.dirceuresende.com/) - Tente consumir todo o Blog<br>
