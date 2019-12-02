@@ -16,6 +16,8 @@
 
 ========================================================== <br>
 
-3 - Analisar roteiro de certificação  [SQL 2016 Database Administration](https://www.microsoft.com/pt-br/learning/mcsa-sql2016-database-administration-certification.aspx) <br>
+**SQL 2016 Database Administration**
+
+Analisar roteiro de certificação  [SQL 2016 Database Administration](https://www.microsoft.com/pt-br/learning/mcsa-sql2016-database-administration-certification.aspx) <br>
 
     
