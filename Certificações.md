@@ -10,7 +10,7 @@
 
 - 2 - **MCP**  
 
-    Prova 70-462 Administrando bancos de dados do Microsoft SQL Server 2012/2014 SQL
+    Prova 70-462 Administrando bancos de dados do Microsoft SQL Server 2012/2014
 
     Avançar nas demais certificações caso consiga uma vaga na área como DBA SQL Junior.<br>
 
