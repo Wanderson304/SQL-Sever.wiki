@@ -4,15 +4,15 @@
 
 **SQL Server 2012/2014**
 
-- 1 - MTA
+**MTA**
 
-    Prova 98-364 Database Fundamentals
+Prova 98-364 Database Fundamentals
 
-- 2 - **MCP**  
+**MCP**  
 
-    Prova 70-462 Administrando bancos de dados do Microsoft SQL Server 2012/2014
+Prova 70-462 Administrando bancos de dados do Microsoft SQL Server 2012/2014
 
-    Avançar nas demais certificações caso consiga uma vaga na área como DBA SQL Junior.<br>
+  Avançar nas demais certificações caso consiga uma vaga na área como DBA SQL Junior.<br>
 
 ========================================================== <br>
 
