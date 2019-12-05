@@ -1,6 +1,8 @@
 
 **Treinamentos**
 
+0 - [Banco de dados Expert: Linguagem SQL e Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/) <br>
+
 1 - [Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl)<br>
 Aula 5 - ...<br>
 
