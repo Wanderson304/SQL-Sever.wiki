@@ -5,4 +5,4 @@
 [Blog Fabiano](https://blogfabiano.com/)<br>
 [Vitor Faca](https://vfava.wordpress.com/)<br>
 [Dirceu Resende](https://en.dirceuresende.com/) - Tente consumir todo o Blog<br>
-[sqlshack](https://www.sqlshack.com/) <br>
+[Sqlshack](https://www.sqlshack.com/) <br>
