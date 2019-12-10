@@ -25,10 +25,12 @@ Aula 1 - 10:00<br>
 
 10 - [+25 Dicas de Performance no SQL Server - Parte 2](https://cursos.fabriciolima.net/course?courseid=temp1) <br>
 
-11 - [PE Parte I - QO, lookup, sort e merge join - 0 PPT Apresentação e agenda do treinamento]() <br>
+11 - [Formação DBA SQL Server + Always on (HADR)](https://www.udemy.com/course/dba-sqlserver/) <br>
 
-12 - [PE Parte II Estatísticas I, seeks e scan 0 Agenda Apresentação](https://www.youtube.com/watch?v=I_GxrE4zJVM&list=PL3hmzvdnIMYoOm_iDpRKehoEQUClOkfFR) <br>
+12 - [PE Parte I - QO, lookup, sort e merge join - 0 PPT Apresentação e agenda do treinamento]() <br>
 
-13 - [PE Parte III Estatísticas II e spools 0 Agenda e apresentação](https://www.youtube.com/watch?v=GB-Z2Fw-Rx0&list=PL3hmzvdnIMYrx8C_vy5MWuuqF1XrvEs8G) <br>
+13 - [PE Parte II Estatísticas I, seeks e scan 0 Agenda Apresentação](https://www.youtube.com/watch?v=I_GxrE4zJVM&list=PL3hmzvdnIMYoOm_iDpRKehoEQUClOkfFR) <br>
 
-14 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
+14 - [PE Parte III Estatísticas II e spools 0 Agenda e apresentação](https://www.youtube.com/watch?v=GB-Z2Fw-Rx0&list=PL3hmzvdnIMYrx8C_vy5MWuuqF1XrvEs8G) <br>
+
+15 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
