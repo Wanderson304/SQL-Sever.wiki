@@ -97,7 +97,8 @@ FROM humanresources.JobCandidate
 INSERT INTO person.Password<br>
 SELECT * FROM #HJTEMP
 
-
+-- Verificar espaço usado <br>
+EXEC sp_spaceused <br>
 
 
 
