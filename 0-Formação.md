@@ -3,7 +3,7 @@
 
 0.0 - [Banco de dados Expert: Linguagem SQL e Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/) <br>
 
-- MTA Prova 98-364 Database Fundamentals.
+- **MTA Prova 98-364 Database Fundamentals**.
 
 0.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
 
@@ -33,7 +33,7 @@ Aula 1 - 10:00<br>
 
 10 - [+25 Dicas de Performance no SQL Server - Parte 2](https://cursos.fabriciolima.net/course?courseid=temp1) <br>
 
-- MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014.
+- **MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014.**
 
 11 - [Formação DBA SQL Server + Always on (HADR)](https://www.udemy.com/course/dba-sqlserver/) <br>
 
@@ -45,7 +45,9 @@ Aula 1 - 10:00<br>
 
 15 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
 
-**Treinamentos - Estilo Maratona**
+- **Prova 70-764 - Administração de uma infraestrutura de banco de dados SQL (1/2)**
+
+
 
 
 
