@@ -45,7 +45,7 @@ Aula 1 - 10:00<br>
 
 15 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
 
-- **Prova 70-764 - Administração de uma infraestrutura de banco de dados SQL (1/2)**
+- **MCP Prova 70-764 - Administração de uma infraestrutura de banco de dados SQL (1/2)**
 
 
 
