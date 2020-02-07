@@ -3,6 +3,8 @@
 
 0.0 - [Banco de dados Expert: Linguagem SQL e Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/) <br>
 
+- Prova - Database Fundamentos.
+
 0.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
 
 0.3 - [SQL Server Administration Part 2](https://www.udemy.com/course/sql-server-administration-part-2/) <br>
@@ -30,6 +32,8 @@ Aula 1 - 10:00<br>
 9 - [Tarefas do Dia a Dia de um DBA - Backup e Restore](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-backup-e-restore/) <br>
 
 10 - [+25 Dicas de Performance no SQL Server - Parte 2](https://cursos.fabriciolima.net/course?courseid=temp1) <br>
+
+- Prova - Database Administrator.
 
 11 - [Formação DBA SQL Server + Always on (HADR)](https://www.udemy.com/course/dba-sqlserver/) <br>
 
