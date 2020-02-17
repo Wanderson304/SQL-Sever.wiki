@@ -2,6 +2,8 @@
 
 [Microsoft SQL documentation - Geral](https://docs.microsoft.com/pt-br/sql/?view=sql-server-2017)<br>
 
+[SQL Docs Feedback](https://aka.ms/sqldocsfeedback.)
+
 [SQL Server: Centro de Educação](https://docs.microsoft.com/pt-br/sql/lp/sql-server/sql-education-center?view=sql-server-2017)<br>
 
 [SQL Server 2014](https://docs.microsoft.com/pt-br/sql/getting-started/documentation-for-sql-server-2014-tools-and-add-in-components?view=sql-server-2014)<br>
