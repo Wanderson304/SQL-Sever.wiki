@@ -33,7 +33,7 @@ Aula 1 - 10:00<br>
 
 10 - [SQL Server Administration Part 3](https://www.udemy.com/course/sql-server-administration-part-3/) <br>
 
-- **MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014.**
+- **MCP Prova 70-461 - Consulta do Microsoft SQL Server 2012/2014 (1/3)**
 
 11 - [Formação DBA SQL Server + Always on (HADR)](https://www.udemy.com/course/dba-sqlserver/) <br>
 
@@ -45,6 +45,7 @@ Aula 1 - 10:00<br>
 
 15 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
 
+- **MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014 (2/3)**
 
 
 
