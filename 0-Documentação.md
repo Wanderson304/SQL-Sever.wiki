@@ -1,6 +1,6 @@
 **Documentação**
 
-[Microsoft SQL documentation - Geral](https://docs.microsoft.com/pt-br/sql/?view=sql-server-2017)<br>
+[Microsoft SQL documentation Geral](https://docs.microsoft.com/pt-br/sql/?view=sql-server-2017)<br>
 
 [SQL Docs Feedback](https://aka.ms/sqldocsfeedback.)
 
