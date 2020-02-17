@@ -6,7 +6,7 @@
 
 [SQL Server 2014](https://docs.microsoft.com/pt-br/sql/getting-started/documentation-for-sql-server-2014-tools-and-add-in-components?view=sql-server-2014)<br>
 
-[**SQL Server 2017**](https://docs.microsoft.com/pt-br/sql/sql-server/educational-sql-resources?view=sql-server-2017)<br>
+[**SQL Server 2017**](https://docs.microsoft.com/pt-br/sql/sql-server/?view=sql-server-2017)<br>
 
 [SQL Server 2019](https://docs.microsoft.com/pt-br/sql/sql-server/what-s-new-in-sql-server-ver15?view=sql-server-ver15)<br>
 
