@@ -7,7 +7,10 @@
 
 0.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
 
-0.3 - [SQL Server Administration Part 2](https://www.udemy.com/course/sql-server-administration-part-2/) <br>
+0.2 - [SQL Server Administration Part 2](https://www.udemy.com/course/sql-server-administration-part-2/) <br>
+
+0.3 - [SQL Server Administration Part 3](https://www.udemy.com/course/sql-server-administration-part-3/) <br>
+
 
 ----------------------------------------------------------------------------------------------- <br>
 1 - [Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl) - 
@@ -33,8 +36,6 @@ Aula 1 - 10:00<br>
 9 - [Tarefas do Dia a Dia de um DBA - Backup e Restore](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-backup-e-restore/) <br>
 
 10 - [+25 Dicas de Performance no SQL Server - Parte 2](https://cursos.fabriciolima.net/course?courseid=temp1) <br>
-
-10 - [SQL Server Administration Part 3](https://www.udemy.com/course/sql-server-administration-part-3/) <br>
 
 - **MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014 (2/3)**
 
