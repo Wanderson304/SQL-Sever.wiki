@@ -48,7 +48,7 @@ Aula 1 - 10:00<br>
 
 15 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
 
-- **MCP Prova 70-463 - Implementando um Data Warehouse com Microsoft SQL Server 2012/2014**
+
 
 
 
