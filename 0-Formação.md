@@ -5,6 +5,8 @@
 
 - **MTA Prova 98-364 Database Fundamentals**.
 
+**Obs:** _Siga os cursos abaixo após ler toda a documentação_.
+
 0.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
 
 0.2 - [SQL Server Administration Part 2](https://www.udemy.com/course/sql-server-administration-part-2/) <br>
