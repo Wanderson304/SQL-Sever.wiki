@@ -9,6 +9,7 @@
 
 0.3 - [SQL Server Administration Part 2](https://www.udemy.com/course/sql-server-administration-part-2/) <br>
 
+--------------------------------------------------------------------------- <br>
 1 - [Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl) - 
 Aula 5 - ...<br>
 
