@@ -5,6 +5,8 @@
 
 - **MTA Prova 98-364 Database Fundamentals**.
 
+**Obs:** Caso queira aprender mais sobre T-SQL [CLIQUE AQUI](https://github.com/Wanderson304/T-SQL/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+
 **Obs:** _Siga os cursos abaixo após ler toda a documentação_.
 
 0.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
