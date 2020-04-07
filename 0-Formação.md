@@ -7,7 +7,7 @@
 
 **Obs:** Caso queira aprender mais sobre T-SQL [CLIQUE AQUI](https://github.com/Wanderson304/T-SQL/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
-**Obs:** _Siga os cursos abaixo após ler toda a documentação_.
+**Obs:** _Siga os cursos abaixo após ler toda a [documentação](https://github.com/Wanderson304/SQL-Sever/wiki/0-Documenta%C3%A7%C3%A3o)_.
 
 0.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
 
