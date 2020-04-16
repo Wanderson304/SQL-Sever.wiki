@@ -6,4 +6,5 @@
 [Vitor Faca](https://vfava.wordpress.com/)<br>
 [Dirceu Resende](https://en.dirceuresende.com/) - Tente consumir todo o Blog<br>
 [Sqlshack](https://www.sqlshack.com/) <br>
-[bANCO DE DADOS DE EXEMPLO](https://docs.microsoft.com/pt-br/sql/samples/adventureworks-install-configure?view=sql-server-ver15) <br>
+[banco de Dados de Exemplo](https://docs.microsoft.com/pt-br/sql/samples/adventureworks-install-configure?view=sql-server-ver15) <br>
+[Blog Paul Randal](https://www.sqlskills.com/blogs/paul/category/sql101/) - MVP Internacional<br>
