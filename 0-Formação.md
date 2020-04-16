@@ -18,7 +18,7 @@
 
 ----------------------------------------------------------------------------------------------- <br>
 
-0 - [SQL Server 2016 - Dia a dia](https://www.youtube.com/watch?v=MdYX5wojC-s&list=PLegVz0fLdvBqFGheCpqCau21kR2U5zBeh) <br>
+0 - [SQL Server 2016 - Dia a dia](https://www.youtube.com/watch?v=MdYX5wojC-s&list=PLegVz0fLdvBqFGheCpqCau21kR2U5zBeh) - Aula 2 - OK<br>
 
 1 - [Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl) - 
 Aula 5 - ...<br>
