@@ -1,6 +1,6 @@
 **Backup**
 
-
+[Dicas para DBA Iniciante – Estratégia de Backup](https://vitorfava.com/tag/plano-de-manutencao/) <br>
 PDF
 
 [SQL Server Backup and Restore](https://www.red-gate.com/library/sql-server-backup-and-restore) <br>
