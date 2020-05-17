@@ -5,4 +5,5 @@
 [ERRO AO ABRIR O SQL SERVER CONFIGURATION MANAGER](https://suporte.wolterskluwer.com.br/hc/pt-br/articles/360031908072-E1241-Ao-acessar-o-sistema-nas-esta%C3%A7%C3%B5es-apresenta-o-erro-Conex%C3%A3o-com-a-base-principal-falhou-Verifique-os-par%C3%A2metros-informados-) <br>
 [installing SQL Server 2017 - Erro VS Shell installation has failed with exit code 1638](https://dba.stackexchange.com/questions/190090/help-installing-sql-server-2017-vs-shell-installation-has-failed-with-exit-cod)<br>
 [installing SQL Server 2017 - Erro VS Shell installation has failed with exit code 1638 II](https://blog.sqlauthority.com/2017/12/21/sql-server-fix-error-vs-shell-installation-failed-exit-code-1638/) <BR>
-
+[Unable to access sql server configuration manager](https://stackoverflow.com/questions/10462050/unable-to-access-sql-server-configuration-manager) <br>
+[Why did a network-related or instance-specific error occur while establishing a connection to SQL Server?](https://stackoverflow.com/questions/1391503/why-did-a-network-related-or-instance-specific-error-occur-while-establishing-a) <br>
