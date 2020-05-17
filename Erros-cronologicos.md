@@ -3,3 +3,6 @@
 [Erro sem permissao de acesso remoto MSSQL](http://www.systematiza.com.br/site/?page_id=837) <br>
 [Erro sem permissao de acesso remoto MSSL II](https://suporte.wolterskluwer.com.br/hc/pt-br/articles/360031908072-E1241-Ao-acessar-o-sistema-nas-esta%C3%A7%C3%B5es-apresenta-o-erro-Conex%C3%A3o-com-a-base-principal-falhou-Verifique-os-par%C3%A2metros-informados-) <br>
 [ERRO AO ABRIR O SQL SERVER CONFIGURATION MANAGER](https://suporte.wolterskluwer.com.br/hc/pt-br/articles/360031908072-E1241-Ao-acessar-o-sistema-nas-esta%C3%A7%C3%B5es-apresenta-o-erro-Conex%C3%A3o-com-a-base-principal-falhou-Verifique-os-par%C3%A2metros-informados-) <br>
+[installing SQL Server 2017 - Erro VS Shell installation has failed with exit code 1638](https://dba.stackexchange.com/questions/190090/help-installing-sql-server-2017-vs-shell-installation-has-failed-with-exit-cod)<br>
+[installing SQL Server 2017 - Erro VS Shell installation has failed with exit code 1638 II](https://blog.sqlauthority.com/2017/12/21/sql-server-fix-error-vs-shell-installation-failed-exit-code-1638/) <BR>
+
