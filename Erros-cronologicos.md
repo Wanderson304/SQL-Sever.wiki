@@ -7,3 +7,4 @@
 [installing SQL Server 2017 - Erro VS Shell installation has failed with exit code 1638 II](https://blog.sqlauthority.com/2017/12/21/sql-server-fix-error-vs-shell-installation-failed-exit-code-1638/) <BR>
 [Unable to access sql server configuration manager](https://stackoverflow.com/questions/10462050/unable-to-access-sql-server-configuration-manager) <br>
 [Why did a network-related or instance-specific error occur while establishing a connection to SQL Server?](https://stackoverflow.com/questions/1391503/why-did-a-network-related-or-instance-specific-error-occur-while-establishing-a) <br>
+[Configure the Windows Firewall to Allow SQL Server Access](https://docs.microsoft.com/pt-br/sql/sql-server/install/configure-the-windows-firewall-to-allow-sql-server-access?view=sql-server-ver15) <br>
