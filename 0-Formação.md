@@ -48,7 +48,7 @@ Aula 1 - 10:00<br>
 
 11 - [Formação DBA SQL Server + Always on (HADR)](https://www.udemy.com/course/dba-sqlserver/) <br>
 
-12 - [PE Parte I - QO, lookup, sort e merge join - 0 PPT Apresentação e agenda do treinamento]() <br>
+12 - [PE Parte I - QO, lookup, sort e merge join - 0 PPT Apresentação e agenda do treinamento](https://www.youtube.com/watch?v=u29uI5gKRyU&list=PL3hmzvdnIMYqX1aGj11OwKwC7adRR1nAu) <br>
 
 13 - [PE Parte II Estatísticas I, seeks e scan 0 Agenda Apresentação](https://www.youtube.com/watch?v=I_GxrE4zJVM&list=PL3hmzvdnIMYoOm_iDpRKehoEQUClOkfFR) <br>
 
