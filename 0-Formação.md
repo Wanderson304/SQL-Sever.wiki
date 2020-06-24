@@ -9,11 +9,13 @@
 
 **Obs:** _Siga os cursos abaixo após ler toda a [documentação](https://github.com/Wanderson304/SQL-Sever/wiki/0-Documenta%C3%A7%C3%A3o)_.
 
-0.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
+1.0 - [SQL SERVER Jobs e Alertas. Automatização para DEVs e DBA.](https://www.udemy.com/course/sqlserverjobsandalerts/) <br>
 
-0.2 - [SQL Server Administration Part 2](https://www.udemy.com/course/sql-server-administration-part-2/) <br>
+1.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
 
-0.3 - [SQL Server Administration Part 3](https://www.udemy.com/course/sql-server-administration-part-3/) <br>
+1.2 - [SQL Server Administration Part 2](https://www.udemy.com/course/sql-server-administration-part-2/) <br>
+
+1.3 - [SQL Server Administration Part 3](https://www.udemy.com/course/sql-server-administration-part-3/) <br>
 
 
 ----------------------------------------------------------------------------------------------- <br>
