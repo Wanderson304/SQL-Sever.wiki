@@ -1,7 +1,7 @@
 
 **Treinamentos**
 
-0.0 - [Banco de dados Expert: Linguagem SQL e Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/) - Aula 90 - 17:24<br>
+0.0 - [Banco de dados Expert: Linguagem SQL e Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/) - <br>
 
 - **MTA Prova 98-364 Database Fundamentals**.
 
