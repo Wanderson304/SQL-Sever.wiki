@@ -11,6 +11,9 @@
 
 1.0 - [SQL SERVER Jobs e Alertas. Automatização para DEVs e DBA.](https://www.udemy.com/course/sqlserverjobsandalerts/) <br>
 
+
+- Os próximos 3 cursos abaixo são em inglês. Pode pular para os em Português.
+
 1.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
 
 1.2 - [SQL Server Administration Part 2](https://www.udemy.com/course/sql-server-administration-part-2/) <br>
@@ -20,7 +23,7 @@
 
 ----------------------------------------------------------------------------------------------- <br>
 
-0 - [SQL Server 2016 - Dia a dia](https://www.youtube.com/watch?v=MdYX5wojC-s&list=PLegVz0fLdvBqFGheCpqCau21kR2U5zBeh) -Aula 12 - OK<br>
+0 - [SQL Server 2016 - Dia a dia](https://www.youtube.com/watch?v=MdYX5wojC-s&list=PLegVz0fLdvBqFGheCpqCau21kR2U5zBeh) - OK<br>
 
 1 - [Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl) - 
 Aula 5 - ...<br>
