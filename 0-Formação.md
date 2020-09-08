@@ -40,11 +40,14 @@ Aula 1 - 10:00<br>
 
 7 - [Tarefas do Dia a Dia de um DBA - Gerenciamento de Acesso](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-gerenciamento-de-acesso/) <br>
 
-8 - [25 Dicas de Performance no SQL Server - Parte 1](https://cursos.fabriciolima.net/course?courseid=25-dicas-de-performance-no-sql-server-parte-1) <br>
+8 - [Tarefas do Dia a Dia de um DBA - Backup e Restore](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-backup-e-restore/) <br>
 
-9 - [Tarefas do Dia a Dia de um DBA - Backup e Restore](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-backup-e-restore/) <br>
+9 - [25 Dicas de Performance no SQL Server - Parte 1](https://cursos.fabriciolima.net/course?courseid=25-dicas-de-performance-no-sql-server-parte-1) <br>
+10.0 - [+25 Dicas de Performance no SQL Server - Parte 2](https://cursos.fabriciolima.net/course?courseid=temp1) <br>
+10.1 - [+25 Dicas de Performance no SQL Server - Parte 3](https://cursos.powertuning.com.br/course?courseid=25dicas3) <br>
+10.2 - [+25 Dicas de Performance no SQL Server - Parte 4](https://cursos.powertuning.com.br/course?courseid=25dicas4) <br>
+10.3 - [+25 Dicas de Performance no SQL Server - Parte 5](https://cursos.powertuning.com.br/course?courseid=25dicas5) <br>
 
-10 - [+25 Dicas de Performance no SQL Server - Parte 2](https://cursos.fabriciolima.net/course?courseid=temp1) <br>
 
 - **MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014 (2/3)**
 
