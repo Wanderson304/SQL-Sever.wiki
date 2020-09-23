@@ -5,5 +5,6 @@
 
 **Treinamentos**
 
+0 - [Automatizar tarefas no SQL Server](https://docs.microsoft.com/pt-br/learn/paths/automate-tasks-sql-server/) <br>
 1 - [Criando Jobs e Alertas com SQL Server Agent.](https://www.udemy.com/course/sqlserverjobsandalerts/) <br>
 
