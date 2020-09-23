@@ -5,5 +5,5 @@
 
 **Treinamentos**
 
-1 - [https://www.udemy.com/course/sqlserverjobsandalerts/](Criando Jobs e Alertas com SQL Server Agent.) <br>
+1 - [Criando Jobs e Alertas com SQL Server Agent.](https://www.udemy.com/course/sqlserverjobsandalerts/) <br>
 
