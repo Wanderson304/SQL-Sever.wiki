@@ -67,6 +67,7 @@ Aula 1 - 10:00<br>
 
 17 - [Azure SQL Database | Módulo 01: Conceitos básicos para iniciar essa jornada na Nuvem]() <br>
 18 - [Azure SQL Database | Módulo  02: Administrando o Azure SQL Database](https://cursos.powertuning.com.br/course?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento) <br>
+19 - [Microsoft Azure Training - Azure SQL Database (Exam 70-533)](https://www.youtube.com/watch?v=BYgF-Of-61I&list=PLPie5drlGW25NnMjef7HRdSAqEjxz66Ky&index=47) <br>
 
 
 
