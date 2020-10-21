@@ -65,9 +65,7 @@ Aula 1 - 10:00<br>
 15 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
 16 - [Segurança no SQL Server Módulo 2](https://cursos.powertuning.com.br/course?courseid=seguranca-sql-server-modulo-2) <br>
 
-17 - [Azure SQL Database | Módulo 01: Conceitos básicos para iniciar essa jornada na Nuvem](https://cursos.powertuning.com.br/course?courseid=mdulo-01-azure-sql-database-conceitos-bsicos-para-iniciar-essa-jornada-na-nuvem) <br>
-18 - [Azure SQL Database | Módulo  02: Administrando o Azure SQL Database](https://cursos.powertuning.com.br/course?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento) <br>
-19 - [Microsoft Azure Training - Azure SQL Database (Exam 70-533)](https://www.youtube.com/watch?v=BYgF-Of-61I&list=PLPie5drlGW25NnMjef7HRdSAqEjxz66Ky&index=47) <br>
+17 - [Microsoft Azure Training - Azure SQL Database (Exam 70-533)](https://www.youtube.com/watch?v=BYgF-Of-61I&list=PLPie5drlGW25NnMjef7HRdSAqEjxz66Ky&index=47) <br>
 
 
 
