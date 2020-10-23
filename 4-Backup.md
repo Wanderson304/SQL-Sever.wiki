@@ -7,6 +7,9 @@
 
 **Treinamentos**
 
+[SQL Server: O curso completo de BACKUP e RESTORE](https://www.udemy.com/course/sql-server-o-curso-completo-de-backup-e-restore/) <br>
+[Tarefas do Dia a Dia de um DBA - Backup e Restore](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-backup-e-restore/) <br>
+
 **Outros**
 
 [Estratégias de backup e restauração (ou recuperação) para bancos de dados SQL Server](https://www.iperiusbackup.net/pt-br/estrategias-de-backup-e-restauracao-ou-recuperacao-para-bancos-de-dados-sql-server/)<br>
