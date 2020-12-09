@@ -6,3 +6,5 @@
 [Monitoramento no SQL Server o que fazer](https://www.youtube.com/watch?v=GFAGJnKgk8U)<br>
 [Monitoramento no SQL Server](https://www.youtube.com/watch?v=kVfmfVE37XU&list=PL3865_htQPzVhtQOMlLM8XJ7lHmoqzM3T) <br>
 [SQL Saturday 676 - Monitorando o seu ambiente SQL Server com o Zabbix](https://www.youtube.com/watch?v=oOTDNQxiuz4) <br>
+[SQL Server – Como enviar Torpedos SMS utilizando o CLR (C#) e a API da Mais Resultado (PG Soluções)](https://www.dirceuresende.com/blog/sql-server-como-enviar-torpedos-sms-utilizando-o-clr-csharp-e-a-api-da-mais-resultado-pg-solucoes/) <br>
+[SQL Server – Como ativar e configurar o Database mail para enviar e monitorar e-mails pelo banco de dados (sp_send_dbmail)](https://www.dirceuresende.com/blog/como-habilitar-enviar-monitorar-emails-pelo-sql-server-sp_send_dbmail/) <br>
