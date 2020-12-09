@@ -7,7 +7,6 @@
 [Comparing Extended Events vs SQL Trace – or why SQL Trace & Profiler are just a thing of the past :-)](http://andreas-wolter.com/en/extended-events-vs-sql-trace/) <br>
 [Performance overhead of tracing with Extended Event targets vs SQL Trace under CPU Load](http://andreas-wolter.com/en/performance-overhead-of-tracing-with-extended-event-targets-vs-sql-trace-under-cpu-load/) <br>
 [Measuring “Observer Overhead” of SQL Trace vs. Extended Events](https://sqlperformance.com/2012/10/sql-trace/observer-overhead-trace-extended-events) <br>
-[]() <br>
 
 [SQL Server – Como identificar e coletar informações de consultas demoradas utilizando Extended Events (XE)](https://imasters.com.br/banco-de-dados/sql-server-como-identificar-e-coletar-informacoes-de-consultas-demoradas-utilizando-extended-events-xe) <br>
 [SQL Server – Como gerar um histórico de deadlocks para análise de falhas em rotinas](https://www.dirceuresende.com/blog/sql-server-como-gerar-um-monitoramento-de-historico-de-deadlocks-para-analise-de-falhas-em-rotinas/) <br>
