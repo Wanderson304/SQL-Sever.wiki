@@ -15,4 +15,4 @@
 [SQL Server – Utilizando a SP WhoIsActive para identificar Locks, Blocks, Queries Lentas, Queries em Execução e muito mais](https://www.dirceuresende.com/blog/sql-server-utilizando-a-sp-whoisactive-para-identificar-locks-blocks-queries-lentas-queries-em-execucao-e-muito-mais/) <br>
 [SQL Server – Query para retornar as consultas em execução (sp_WhoIsActive sem consumir TempDB)](https://www.dirceuresende.com/blog/sql-server-query-para-retornar-as-sessoes-ativas-sp_whoisactive-sem-consumir-tempdb/) <br>
 
-
+[Curso MS SQL Server Profiler Basics](https://www.youtube.com/watch?v=mJ8Dyv4Uk6E&list=PLlsB_pZhdsl6zTdUVt0ofFuMsrEN0wK3f) <br>
