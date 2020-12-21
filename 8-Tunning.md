@@ -16,3 +16,8 @@
 [SQL Server – Query para retornar as consultas em execução (sp_WhoIsActive sem consumir TempDB)](https://www.dirceuresende.com/blog/sql-server-query-para-retornar-as-sessoes-ativas-sp_whoisactive-sem-consumir-tempdb/) <br>
 
 [Curso MS SQL Server Profiler Basics](https://www.youtube.com/watch?v=mJ8Dyv4Uk6E&list=PLlsB_pZhdsl6zTdUVt0ofFuMsrEN0wK3f) <br>
+
+**Ouro**
+
+[Tipo de esperas SQL server](https://blog.sqlauthority.com/2011/02/01/sql-server-wait-stats-wait-types-wait-queues-day-0-of-28-2/) <br>
+
