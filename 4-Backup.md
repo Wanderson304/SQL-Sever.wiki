@@ -20,9 +20,6 @@
 **Backup no Account Storage**
 
 [Como usar o Armazenamento de Blog do Azure para backup e restauração do SQL Server](https://www.mssqltips.com/sqlservertip/5941/how-to-use-azure-blog-storage-for-sql-server-backup-and-restore/) <br>
-
 [SQL Server backups to Azure Blob storage](https://dallasdbas.com/sql-backups-azure-storage/) <br>
-
 [Backup On-Premise SQL Server to Azure BLOB Storage](https://sqlundercover.com/2020/06/22/backup-on-premise-sql-server-to-azure-blob-storage/) <br>
-
 [Azure Backup: SQL Databases and How To Back Them Up](https://cloud.netapp.com/blog/hosted-database-backup-azure) <br>
