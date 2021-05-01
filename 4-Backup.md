@@ -12,6 +12,7 @@
 
 **Outros**
 
+[Como realizar BACKUP e RESTORE no Microsoft SQL Server?](http://www.bosontreinamentos.com.br/sql-com-sql-server/como-realizar-backup-e-restore-no-microsoft-sql-server/) <br>
 [Estratégias de backup e restauração (ou recuperação) para bancos de dados SQL Server](https://www.iperiusbackup.net/pt-br/estrategias-de-backup-e-restauracao-ou-recuperacao-para-bancos-de-dados-sql-server/)<br>
 [Dicas para DBA Iniciante – Estratégia de Backup](https://vitorfava.com/tag/plano-de-manutencao/) <br>
 [SQL Server Backup and Restore](https://www.red-gate.com/library/sql-server-backup-and-restore) <br>
