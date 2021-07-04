@@ -29,10 +29,8 @@
 ----------------------------------------------------------------------------------------------- <br>
 
 0 - [SQL Server 2016 - Dia a dia](https://www.youtube.com/watch?v=MdYX5wojC-s&list=PLegVz0fLdvBqFGheCpqCau21kR2U5zBeh) - OK<br>
-
 1 - [Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl) - 
 Aula 5 - ...<br>
-
 2 - [Dicas ara um DBA iniciante](https://www.youtube.com/watch?v=es6nJU0I4Jc&list=PLB1mbTJCM4RP4AjpxGfTG8AYoXLQeWHXw) -
 Aula 1 - 10:00<br>
 
@@ -43,13 +41,9 @@ Aula 1 - 10:00<br>
 4 - [SQL Server 2017 on Linux](https://docs.microsoft.com/en-us/learn/paths/sql-server-2017-on-linux/) - [Fonte](https://docs.microsoft.com/en-us/learn/browse/) 
 
 5 - [Tarefas do Dia a Dia de um DBA - Atividades Diversas](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-atividades-diversas/) <br>
-
 6 - [Tarefas do Dia a Dia de um DBA - Alertas no SQL Server](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-alertas-no-sql-server/) <br>
-
 7 - [Tarefas do Dia a Dia de um DBA - Gerenciamento de Acesso](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-gerenciamento-de-acesso/) <br>
-
 8 - [Tarefas do Dia a Dia de um DBA - Backup e Restore](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-backup-e-restore/) <br>
-
 9 - [25 Dicas de Performance no SQL Server - Parte 1](https://cursos.fabriciolima.net/course?courseid=25-dicas-de-performance-no-sql-server-parte-1) <br>
 10.0 - [+25 Dicas de Performance no SQL Server - Parte 2](https://cursos.fabriciolima.net/course?courseid=temp1) <br>
 10.1 - [+25 Dicas de Performance no SQL Server - Parte 3](https://cursos.powertuning.com.br/course?courseid=25dicas3) <br>
@@ -60,11 +54,8 @@ Aula 1 - 10:00<br>
 - **MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014 (2/3)**
 
 11 - [Formação DBA SQL Server + Always on (HADR)](https://www.udemy.com/course/dba-sqlserver/) <br>
-
 12 - [PE Parte I - QO, lookup, sort e merge join - 0 PPT Apresentação e agenda do treinamento](https://www.youtube.com/watch?v=u29uI5gKRyU&list=PL3hmzvdnIMYqX1aGj11OwKwC7adRR1nAu) <br>
-
 13 - [PE Parte II Estatísticas I, seeks e scan 0 Agenda Apresentação](https://www.youtube.com/watch?v=I_GxrE4zJVM&list=PL3hmzvdnIMYoOm_iDpRKehoEQUClOkfFR) <br>
-
 14 - [PE Parte III Estatísticas II e spools 0 Agenda e apresentação](https://www.youtube.com/watch?v=GB-Z2Fw-Rx0&list=PL3hmzvdnIMYrx8C_vy5MWuuqF1XrvEs8G) <br>
 
 15 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
