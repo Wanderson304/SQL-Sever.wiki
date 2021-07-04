@@ -15,10 +15,15 @@
 - Os próximos 3 cursos abaixo são em inglês. Pode pular para os em Português.
 
 1.1 - [SQL Server Administration Part1](https://www.udemy.com/course/sql-server-administration-part1/) <br>
-
 1.2 - [SQL Server Administration Part 2](https://www.udemy.com/course/sql-server-administration-part-2/) <br>
-
 1.3 - [SQL Server Administration Part 3](https://www.udemy.com/course/sql-server-administration-part-3/) <br>
+
+- Em português
+
+1.0 - [Administrando o SQL SERVER](https://www.udemy.com/course/sqlservermoduloadm/) <br>
+1.1 - [Cuidando da Performance no SQL SERVER - 41 Horas](https://www.udemy.com/course/performance-no-sql-server/) <br>
+1.2 - [Cuidando da Segurança no SQL SERVER](https://www.udemy.com/course/seguranca-no-sql-server/) <br>
+
 
 
 ----------------------------------------------------------------------------------------------- <br>
