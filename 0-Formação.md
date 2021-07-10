@@ -9,8 +9,7 @@
 
 **Obs:** _Siga os cursos abaixo após ler toda a [documentação](https://github.com/Wanderson304/SQL-Sever/wiki/0-Documenta%C3%A7%C3%A3o)_.
 
-1.0 - [SQL SERVER Jobs e Alertas. Automatização para DEVs e DBA.](https://www.udemy.com/course/sqlserverjobsandalerts/) <br>
-
+1.0 - [Administrando o SQL SERVER](https://www.udemy.com/course/sqlservermoduloadm/) <br>
 
 - Os próximos 3 cursos abaixo são em inglês. Pode pular para os em Português.
 
@@ -20,7 +19,7 @@
 
 - Em português
 
-1.0 - [Administrando o SQL SERVER](https://www.udemy.com/course/sqlservermoduloadm/) <br>
+1.0 - [SQL SERVER Jobs e Alertas. Automatização para DEVs e DBA.](https://www.udemy.com/course/sqlserverjobsandalerts/) <br>
 1.1 - [Cuidando da Performance no SQL SERVER - 41 Horas](https://www.udemy.com/course/performance-no-sql-server/) <br>
 1.2 - [Cuidando da Segurança no SQL SERVER](https://www.udemy.com/course/seguranca-no-sql-server/) <br>
 
