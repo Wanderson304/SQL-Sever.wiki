@@ -29,7 +29,7 @@
 
 0 - [SQL Server 2016 - Dia a dia](https://www.youtube.com/watch?v=MdYX5wojC-s&list=PLegVz0fLdvBqFGheCpqCau21kR2U5zBeh) - OK<br>
 1 - [Be a DataMaster - Vitor Fava](https://www.youtube.com/watch?v=OhQMQe3BuZA&list=PLB1mbTJCM4ROf0UvA7doSaw8Dh0bXi1Kl) - 
-Aula 4 - ...<br>
+Aula 5 - ...<br>
 2 - [Dicas ara um DBA iniciante](https://www.youtube.com/watch?v=es6nJU0I4Jc&list=PLB1mbTJCM4RP4AjpxGfTG8AYoXLQeWHXw) -
 Aula 1 - 10:00<br>
 
