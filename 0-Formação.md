@@ -55,9 +55,17 @@
 13 - [PE Parte II Estatísticas I, seeks e scan 0 Agenda Apresentação](https://www.youtube.com/watch?v=I_GxrE4zJVM&list=PL3hmzvdnIMYoOm_iDpRKehoEQUClOkfFR) <br>
 14 - [PE Parte III Estatísticas II e spools 0 Agenda e apresentação](https://www.youtube.com/watch?v=GB-Z2Fw-Rx0&list=PL3hmzvdnIMYrx8C_vy5MWuuqF1XrvEs8G) <br>
 
+**Segurança**
+
 15 - [Segurança no SQL Server Módulo 1](https://cursos.fabriciolima.net/course?courseid=seguranca-sql-server) <br>
 16 - [Segurança no SQL Server Módulo 2](https://cursos.powertuning.com.br/course?courseid=seguranca-sql-server-modulo-2) <br>
 
+**Alta Disponibilidade**
+
+[HADR | Módulo 01: Início da Jornada​](https://cursos.powertuning.com.br/course?courseid=mdulo-01-hadr-incio-da-jornada) <br>
+[HADR | Módulo 02: Windows Server Failover Clustering](https://cursos.powertuning.com.br/course?courseid=mdulo-02-hadr-windows-server-failover-clustering) <br>
+[HADR | Módulo 03: AlwaysOn Failover Cluster Instances​](https://cursos.powertuning.com.br/course?courseid=mdulo-03-hadr-alwayson-failover-cluster-instances) <br>
+[HADR | Módulos 4 e 5: Always ON Availability Groups​ - Teoria e Prática](https://cursos.powertuning.com.br/course?courseid=mdulos-04-e-05-hadr-alwayson-availability-groups-teoria-e-pratica) <br>
 
 
 
