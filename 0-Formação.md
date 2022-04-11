@@ -9,7 +9,7 @@
 
 **Obs:** _Siga os cursos abaixo após ler toda a [documentação](https://github.com/Wanderson304/SQL-Sever/wiki/0-Documenta%C3%A7%C3%A3o)_.
 
-1.0 - [Administrando o SQL SERVER](https://www.udemy.com/course/sqlservermoduloadm/) <br>
+1.0 - [Administrando o SQL SERVER](https://www.udemy.com/course/servino_sqlserver/) <br>
 
 - Os próximos 3 cursos abaixo são em inglês. Pode pular para os em Português.
 
