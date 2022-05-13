@@ -8,3 +8,4 @@
 [Sqlshack](https://www.sqlshack.com/) <br>
 [banco de Dados de Exemplo](https://docs.microsoft.com/pt-br/sql/samples/adventureworks-install-configure?view=sql-server-ver15) <br>
 [Blog Paul Randal](https://www.sqlskills.com/blogs/paul/category/sql101/) - MVP Internacional<br>
+[TOP 25 melhores blogs de SQL do mundo!](https://www.dirceuresende.com/blog/top-25-melhores-blogs-de-sql-do-mundo/) <br>
