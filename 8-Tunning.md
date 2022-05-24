@@ -21,4 +21,5 @@
 **Ouro**
 
 [Tipo de esperas SQL server](https://blog.sqlauthority.com/2011/02/01/sql-server-wait-stats-wait-types-wait-queues-day-0-of-28-2/) <br>
+[Descrever estatísticas de espera](https://docs.microsoft.com/pt-br/learn/modules/evaluate-performance-improvements/2-describe-wait-statistics) <br>
 
