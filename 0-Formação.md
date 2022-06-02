@@ -47,6 +47,8 @@
 10.2 - [+25 Dicas de Performance no SQL Server - Parte 4](https://cursos.powertuning.com.br/course?courseid=25dicas4) <br>
 10.3 - [+25 Dicas de Performance no SQL Server - Parte 5](https://cursos.powertuning.com.br/course?courseid=25dicas5) <br>
 
+[Scrips dos cursos 10.0 a 10.3](https://github.com/mcflyamorim/GitHub_Cursos/tree/main/PowerTuning) <br>
+
 
 - **MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014 (2/3)**
 
