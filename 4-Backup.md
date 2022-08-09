@@ -14,7 +14,7 @@
 **Outros**
 
 [Tipos de Backup no SQL Server](https://www.youtube.com/watch?v=u8z1mCfn1xM) <br>
-[Como fazer BACKUP no SQL Server | Automatizar BACKUP com plano de manutenção](https://www.youtube.com/watch?v=Q5OQQTm9jDU) <br>
+[Como fazer BACKUP no SQL Server | Automatizar BACKUP com plano de manutenção](https://www.youtube.com/watch?v=Q5OQQTm9jDU) - [[TOP]] <br>
 [Programar BACKUP FULL ou DIFERENCIAL/LOG automaticamente no SQL Server Express ou licenciado - GUIA](https://www.youtube.com/watch?v=b8G8_PXrCqI) <br>
 
 [Como realizar BACKUP e RESTORE no Microsoft SQL Server?](http://www.bosontreinamentos.com.br/sql-com-sql-server/como-realizar-backup-e-restore-no-microsoft-sql-server/) <br>
