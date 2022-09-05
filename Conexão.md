@@ -3,7 +3,8 @@
 [Doc Configurar a opção remote access de configuração de servidor](https://docs.microsoft.com/pt-br/sql/database-engine/configure-windows/configure-the-remote-access-server-configuration-option?view=sql-server-ver16) <br>
 [Doc Conexão SQL Server](https://docs.microsoft.com/pt-br/sql/relational-databases/lesson-1-connecting-to-the-database-engine?view=sql-server-ver16) <br>
 
-[]()
+[Configurando o SQL Server Acesso Remoto (acesso via rede)](https://www.youtube.com/watch?v=zSyhWQcW1dE) <br>
+[SQL Server - Instalando e habilitando o servidor SQL Server para conexão via rede.](https://www.youtube.com/watch?v=MUTqBdRgE5I) <br>
 
 **Outros**
 
