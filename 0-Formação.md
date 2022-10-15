@@ -1,6 +1,7 @@
 
 **Treinamentos**
 
+0.0 - [SQL SERVER - Banco de Dados Passo a Passo](https://www.youtube.com/playlist?list=PL7iAT8C5wumpQWB8AFW7CwK2nlzh8ZdP9) - [[ TOP ]] <br>
 0.0 - [Banco de dados Expert: Linguagem SQL e Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/)  - Pode usar como projetos a partir da Aula 122 <br>
 
 - **MTA Prova 98-364 Database Fundamentals**.
