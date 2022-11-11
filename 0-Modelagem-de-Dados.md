@@ -5,17 +5,15 @@
 
 **Ferramentas** <br>
 
+Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/0-Modelagem-de-Dados/_edit) <br>
+
 _SQL Power Architect_
 
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[????]() <br>
+[????]() <br>
 
 _SAP PowerDesigner_
 
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[????]() <br>
+[????]() <br>
 
