@@ -30,3 +30,4 @@
 [SQL Server backups to Azure Blob storage](https://dallasdbas.com/sql-backups-azure-storage/) <br>
 [Backup On-Premise SQL Server to Azure BLOB Storage](https://sqlundercover.com/2020/06/22/backup-on-premise-sql-server-to-azure-blob-storage/) <br>
 [Azure Backup: SQL Databases and How To Back Them Up](https://cloud.netapp.com/blog/hosted-database-backup-azure) <br>
+[Backup On-Premise para Azure](https://cursos.powertuning.com.br/path-player?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento&unit=5f11645ee32fc31dc06b97f4Unit) - [[ TOP ]]  <br>
