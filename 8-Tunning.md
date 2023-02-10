@@ -20,6 +20,8 @@
 
 **Ouro**
 
+[Tipos de espera - Doc ofcial](https://learn.microsoft.com/pt-br/sql/relational-databases/system-dynamic-management-views/sys-dm-os-wait-stats-transact-sql?view=sql-server-ver16) <br>
 [Tipo de esperas SQL server](https://blog.sqlauthority.com/2011/02/01/sql-server-wait-stats-wait-types-wait-queues-day-0-of-28-2/) <br>
 [Descrever estatísticas de espera](https://docs.microsoft.com/pt-br/learn/modules/evaluate-performance-improvements/2-describe-wait-statistics) <br>
+[Wait Types mais comuns!](https://www.dbaonboarding.com.br/post/wait-types-mais-comuns) <br>
 
