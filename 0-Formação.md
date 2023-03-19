@@ -12,6 +12,8 @@
 
 Associado a [**Gestao de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
 
+============================================================================= <br>
+
 1.0 - [Administrando o SQL SERVER](https://www.udemy.com/course/servino_sqlserver/) <br>
 
 - Os próximos 3 cursos abaixo são em inglês. Pode pular para os em Português.
