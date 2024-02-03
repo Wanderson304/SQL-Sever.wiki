@@ -15,6 +15,7 @@ Associado a [**Gestao de Operação de Banco de Dados**](https://github.com/Wand
 ============================================================================= <br>
 
 1.0 - [Administrando o SQL SERVER](https://www.udemy.com/course/servino_sqlserver/) <br>
+1.0 [Iniciativa DBA](https://iniciativadba.com.br/dbasql/?fbclid=IwAR2O6v3ZPY4Tcs5S5JCFBRBlgAR0lC_Ch3dxDAdbIbnZWaYslv9B2pF5h-U) <br>
 
 - Os próximos 3 cursos abaixo são em inglês. Pode pular para os em Português.
 
