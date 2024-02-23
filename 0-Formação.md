@@ -10,7 +10,7 @@
 
 **Obs:** _Siga os cursos abaixo após ler toda a [documentação](https://github.com/Wanderson304/SQL-Sever/wiki/0-Documenta%C3%A7%C3%A3o)_.
 
-Associado a [**Gestao de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
+Associado a [**Gestão de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
 
 ============================================================================= <br>
 
