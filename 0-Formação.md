@@ -15,7 +15,7 @@ Associado a [**Gestão de Operação de Banco de Dados**](https://github.com/Wan
 
 ============================================================================= <br>
 
-1.0 - [Administrandor o SQL SERVER](https://www.udemy.com/course/servino_sqlserver/) <br>
+1.0 - [Administrandor o SQL SERVER](https://www.udemy.com/course/servino_sqlserver/) - ...<br>
 
 - Os próximos 3 cursos abaixo são em inglês. Pode pular para os em Português.
 
