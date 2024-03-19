@@ -2,7 +2,7 @@
 
 **Documentação**
 
-[Continuidade de negocio - Backup e Restore](https://docs.microsoft.com/pt-br/sql/relational-databases/backup-restore/create-a-full-database-backup-sql-server?view=sql-server-ver15) <br>
+[Recuperação de banco de dados e continuidade dos negócios – SQL Server](https://learn.microsoft.com/pt-br/sql/database-engine/sql-server-business-continuity-dr?view=sql-server-ver15) <br>
 [Continuidade de negocio -  como fazer](https://docs.microsoft.com/pt-br/sql/relational-databases/backup-restore/back-up-and-restore-of-sql-server-databases?view=sql-server-ver15) <br>
 [BACKUP (Transact-SQL)](https://docs.microsoft.com/pt-br/sql/t-sql/statements/backup-transact-sql?view=sql-server-ver15) <br>
 
