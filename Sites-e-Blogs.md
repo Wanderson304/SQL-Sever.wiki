@@ -3,7 +3,9 @@
 [Mssqltips - Site](https://www.mssqltips.com/sql-server-dba-resources/)<br>
 [Fabricio Lima](https://www.fabriciolima.net/blog/)<br>
 [Blog Fabiano](https://blogfabiano.com/)<br>
+[Iniciativa DBA](https://www.youtube.com/@iniciativadba) - Videos TOP<br>
 [Vitor Faca](https://vfava.wordpress.com/)<br>
+[SQL Server Expert](https://www.youtube.com/@prof-landrySQLServerExpert/playlists) <br>
 [Dirceu Resende](https://en.dirceuresende.com/) - Tente consumir todo o Blog<br>
 [Sqlshack](https://www.sqlshack.com/) <br>
 [banco de Dados de Exemplo](https://docs.microsoft.com/pt-br/sql/samples/adventureworks-install-configure?view=sql-server-ver15) <br>
