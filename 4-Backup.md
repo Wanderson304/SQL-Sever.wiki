@@ -10,6 +10,7 @@
 
 [SQL Server: O curso completo de BACKUP e RESTORE](https://www.udemy.com/course/sql-server-o-curso-completo-de-backup-e-restore/) <br>
 [Tarefas do Dia a Dia de um DBA - Backup e Restore](https://www.udemy.com/course/tarefas-do-dia-a-dia-de-um-dba-backup-e-restore/) <br>
+[Estratégias de Backup e Recuperação de Desastres na AWS](https://www.youtube.com/watch?v=eaq4zfB3FQ4) <br>
 
 **Outros**
 
