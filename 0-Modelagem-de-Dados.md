@@ -15,6 +15,8 @@ _SQL Power Architect_
 [????]() <br>
 [????]() <br>
 
+[Site](https://bestofbi.com/architect-download/) <br>
+
 _PgModeler_
 
 [????]() <br>
