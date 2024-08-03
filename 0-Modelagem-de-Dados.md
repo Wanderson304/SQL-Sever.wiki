@@ -7,6 +7,8 @@ Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataform
 
 **Ferramentas** <br>
 
+[13 melhores ferramentas GRATUITAS de modelagem de dados (2024)]() <br>
+
 _SQL Power Architect_
 
 [????]() <br>
