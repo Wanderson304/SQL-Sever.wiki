@@ -12,6 +12,8 @@ Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataform
 
 _DB diagra_
 
+**Obs:** [[login sso com github]] 
+
 [????]() <br>
 [????]() <br>
 
