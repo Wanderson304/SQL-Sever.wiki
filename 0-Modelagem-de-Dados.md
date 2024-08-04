@@ -28,11 +28,15 @@ _SQL Power Architect_
 
 _PgModeler_
 
-[????]() <br>
-[????]() <br>
+[Instale o pgModeler e use FREE para o resto da vida - SETUP](https://www.youtube.com/watch?v=k4sgeNxAC5Q&t=602s) <br>
+[Curso de PgModeler](https://www.youtube.com/watch?v=-L7ycVqu6LQ&list=PL90IZGdahYmf0NYTY_o2SdsRvvCVu1FB9&index=2) <br>
+[pgmodeler II](https://www.youtube.com/playlist?list=PL8O11VXEG3iWzs1SMVtsL6DM-kHhTYKRC) <br>
+[pgmodeler](https://www.youtube.com/watch?v=ITBrN_hPzCA) <br>
+
 
 [Site](https://pgmodeler.io) <br>
 [Baixar](https://sourceforge.net/projects/pgmodeler/files/0.4.0-alpha1/) <br>
+[Doc Pgmodeler](https://www.pgmodeler.io/support/docs?v=0.9.4) <br>
 
 _SAP PowerDesigner_
 
