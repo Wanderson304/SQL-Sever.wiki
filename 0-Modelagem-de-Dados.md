@@ -23,6 +23,7 @@ _PgModeler_
 [????]() <br>
 
 [Site](https://pgmodeler.io) <br>
+[Baixar](https://sourceforge.net/projects/pgmodeler/files/0.4.0-alpha1/) <br>
 
 _SAP PowerDesigner_
 
