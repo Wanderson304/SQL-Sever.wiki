@@ -10,15 +10,6 @@ Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataform
 [13 melhores ferramentas GRATUITAS de modelagem de dados (2024)]() <br>
 [DBmstool](https://dbmstools.com/) - [[Várias ferramentas]]<br>
 
-_DB diagra_
-
-**Obs:** [[login sso com github]] 
-
-[????]() <br>
-[????]() <br>
-
-[Site](https://dbdiagram.io/home) <br>
-
 _SQL Power Architect_
 
 [????]() <br>
@@ -33,10 +24,18 @@ _PgModeler_
 [pgmodeler II](https://www.youtube.com/playlist?list=PL8O11VXEG3iWzs1SMVtsL6DM-kHhTYKRC) <br>
 [pgmodeler](https://www.youtube.com/watch?v=ITBrN_hPzCA) <br>
 
-
 [Site](https://pgmodeler.io) <br>
 [Baixar](https://sourceforge.net/projects/pgmodeler/files/0.4.0-alpha1/) <br>
 [Doc Pgmodeler](https://www.pgmodeler.io/support/docs?v=0.9.4) <br>
+
+_DB diagra_
+
+**Obs:** [[login sso com github]] 
+
+[????]() <br>
+[????]() <br>
+
+[Site](https://dbdiagram.io/home) <br>
 
 _SAP PowerDesigner_
 
