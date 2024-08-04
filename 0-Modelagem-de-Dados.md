@@ -16,6 +16,7 @@ _SQL Power Architect_
 [????]() <br>
 
 [Site](https://bestofbi.com/architect-download/) <br>
+[Documentação](https://8hi8a2.p3cdn1.secureserver.net/wp-content/uploads/2022/10/SQLPowerArchitectUserGuide-1.0.0.pdf) <br>
 
 _PgModeler_
 
