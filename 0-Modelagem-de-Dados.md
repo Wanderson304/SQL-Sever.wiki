@@ -12,8 +12,9 @@ Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataform
 
 _SQL Power Architect_
 
-[????]() <br>
-[????]() <br>
+[Getting Started with SQL Power Software: Connecting to a Data Source](https://www.youtube.com/watch?v=4itB2nmynH4&list=PL46B6A32ED29CC1C7&index=1) <br>
+[SQL POWER ARCHITECT TEORIA](https://www.youtube.com/watch?v=IxwAoC-rkCs&list=PLUJB9T8fB7iDjAb1HwQPjvW76tm3au8Us) <br>
+[Banco de Dados POWER ARCHITECT](https://www.youtube.com/playlist?list=PLJQSAyp3gR8Re4DZ6Me_fbgP2Pq4qFvBM)<br>
 
 [Site](https://bestofbi.com/architect-download/) <br>
 [Documentação](https://8hi8a2.p3cdn1.secureserver.net/wp-content/uploads/2022/10/SQLPowerArchitectUserGuide-1.0.0.pdf) <br>
