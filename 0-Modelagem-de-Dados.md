@@ -25,7 +25,7 @@ _BR Modelo Web_
 [Modelagem de Dados - Como usar o brModelo para criar Diagrama Entidade-Relacionamento](https://www.youtube.com/watch?v=ZYmRVCk_xBw) <br>
 
 [Site](https://www.brmodeloweb.com/lang/pt-br/index.html) <br>
-[Doc BR Modelo](https://docs.brmodeloweb.com/#/) <br>
+[Documentação](https://docs.brmodeloweb.com/#/) <br>
 
 _SQL Power Architect_
 
