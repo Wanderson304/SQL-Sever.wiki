@@ -10,6 +10,7 @@ Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataform
 
 **Outros**
 
+[Modelagem de Dados I](https://edisciplinas.usp.br/pluginfile.php/5705923/mod_resource/content/1/ModelagemDados.pdf) <br>
 [Entenda o que é Modelagem de Dados, sua importância e quais são seus tipos!](https://voitto.com.br/blog/artigo/modelagem-de-dados) <br>
 [https://www.cin.ufpe.br/~rrbs/pronatec/Introdu%C3%A7%C3%A3o%20a%20Modelagem%20de%20Dados.pdf](https://www.cin.ufpe.br/~rrbs/pronatec/Introdu%C3%A7%C3%A3o%20a%20Modelagem%20de%20Dados.pdf) <br>
 
