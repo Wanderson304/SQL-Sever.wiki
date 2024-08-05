@@ -1,6 +1,8 @@
 **Modelagem**
 
 0 - [Série Projeto de Modelagem de Banco de Dados](https://www.youtube.com/watch?v=5V3_0jxU4rU&list=PLpdAy0tYrnKyFfN5dlviVb6D65rpJK5Jw) - Aula 04 - ... <br>
+0 - [Modelagem de Dados](https://www.youtube.com/watch?v=Q_KTYFgvu1s&list=PLucm8g_ezqNoNHU8tjVeHmRGBFnjDIlxD) <br>
+0 - [Modelagem Conceitual - Exemplo](https://www.youtube.com/watch?v=BzQ7kkTZVIo) <br>
 1 - [Modelagem MUltidimencional](https://www.youtube.com/watch?v=kO1crbxfjmY&list=PLqSr0qZuS30owfDm7hgyb2vFlmeYindUo)<br>
 2 - [Formação Modelagem de dados](https://www.alura.com.br/formacao-modelagem-dados) <br>
 
