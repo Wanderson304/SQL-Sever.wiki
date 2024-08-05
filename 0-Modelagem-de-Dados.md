@@ -15,6 +15,13 @@ Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataform
 [Modelagem de Dados I](https://edisciplinas.usp.br/pluginfile.php/5705923/mod_resource/content/1/ModelagemDados.pdf) <br>
 [Entenda o que é Modelagem de Dados, sua importância e quais são seus tipos!](https://voitto.com.br/blog/artigo/modelagem-de-dados) <br>
 [https://www.cin.ufpe.br/~rrbs/pronatec/Introdu%C3%A7%C3%A3o%20a%20Modelagem%20de%20Dados.pdf](https://www.cin.ufpe.br/~rrbs/pronatec/Introdu%C3%A7%C3%A3o%20a%20Modelagem%20de%20Dados.pdf) <br>
+[Modelagem de banco de Dados](https://www.youtube.com/watch?v=vCVsr_avu0Y&list=PL3JRjVnXiTBb-qG3A9l4kTT6QON4rYeiN) - [[Videos para consultas]]<br>
+
+**Projetos**
+
+[Projeto de Banco de Dados](https://www.inf.ufsc.br/~r.mello/ine5613/12-ER.pdf) <br>
+[Modelagem de Banco de Dados para Petshop](https://www.youtube.com/watch?v=ssWTYH4eChQ&list=PLw6evpAIHgeP_Ui7QpBWJz59WcG4HCKsY) <br>
+[MYSQL - Farmácia : Modelando um sistema de Farmácia](https://www.youtube.com/watch?v=1jFkuhuRWW8&list=PLw6evpAIHgeNXpalBslvyg0B2y9XKC9ON) <br>
 
 **Ferramentas** <br>
 
