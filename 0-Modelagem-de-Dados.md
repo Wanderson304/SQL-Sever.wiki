@@ -8,6 +8,11 @@
 
 Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/0-Modelagem-de-Dados) <br>
 
+**Outros**
+
+[Entenda o que é Modelagem de Dados, sua importância e quais são seus tipos!](https://voitto.com.br/blog/artigo/modelagem-de-dados) <br>
+[https://www.cin.ufpe.br/~rrbs/pronatec/Introdu%C3%A7%C3%A3o%20a%20Modelagem%20de%20Dados.pdf](https://www.cin.ufpe.br/~rrbs/pronatec/Introdu%C3%A7%C3%A3o%20a%20Modelagem%20de%20Dados.pdf) <br>
+
 **Ferramentas** <br>
 
 [13 melhores ferramentas GRATUITAS de modelagem de dados (2024)]() <br>
@@ -16,8 +21,8 @@ Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataform
 _BR Modelo Web_
 
 [Modelo conceitual de banco de dados](https://www.youtube.com/watch?v=bJEYHjjzY6Y) <br>
-[]() <br>
-[]() <br>
+[Usando o brModelo](https://www.youtube.com/watch?v=dk1-y0PnjuU&list=PLWJVgHJ6b_aFSx_57kp0a4aJYcGFYUffo) <br>
+[Modelagem de Dados - Como usar o brModelo para criar Diagrama Entidade-Relacionamento](https://www.youtube.com/watch?v=ZYmRVCk_xBw) <br>
 
 [Site](https://www.brmodeloweb.com/lang/pt-br/index.html) <br>
 [Doc BR Modelo](https://docs.brmodeloweb.com/#/) <br>
