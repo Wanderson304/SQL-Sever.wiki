@@ -11,6 +11,15 @@ Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataform
 [13 melhores ferramentas GRATUITAS de modelagem de dados (2024)]() <br>
 [DBmstool](https://dbmstools.com/) - [[Várias ferramentas]]<br>
 
+_BR Modelo Web_
+
+[Modelo conceitual de banco de dados](https://www.youtube.com/watch?v=bJEYHjjzY6Y) <br>
+[]() <br>
+[]() <br>
+
+[Site](https://www.brmodeloweb.com/lang/pt-br/index.html) <br>
+[Doc BR Modelo](https://docs.brmodeloweb.com/#/) <br>
+
 _SQL Power Architect_
 
 [Getting Started with SQL Power Software: Connecting to a Data Source](https://www.youtube.com/watch?v=4itB2nmynH4&list=PL46B6A32ED29CC1C7&index=1) <br>
