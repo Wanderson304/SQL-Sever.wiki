@@ -41,6 +41,7 @@ _SQL Power Architect_
 
 [Getting Started with SQL Power Software: Connecting to a Data Source](https://www.youtube.com/watch?v=4itB2nmynH4&list=PL46B6A32ED29CC1C7&index=1) <br>
 [SQL POWER ARCHITECT TEORIA](https://www.youtube.com/watch?v=IxwAoC-rkCs&list=PLUJB9T8fB7iDjAb1HwQPjvW76tm3au8Us) <br>
+[Criação de um Data Warehouse modelo estrela usando o SQL Power Architect](https://www.youtube.com/watch?v=40ZlmaEBFUQ) <br>
 [Banco de Dados POWER ARCHITECT](https://www.youtube.com/playlist?list=PLJQSAyp3gR8Re4DZ6Me_fbgP2Pq4qFvBM)<br>
 
 [Site](https://bestofbi.com/architect-download/) <br>
