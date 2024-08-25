@@ -26,5 +26,5 @@ Associado a [T-SQL/Tunning-e-Performance](https://github.com/Wanderson304/T-SQL/
 [Tipo de esperas SQL server](https://blog.sqlauthority.com/2011/02/01/sql-server-wait-stats-wait-types-wait-queues-day-0-of-28-2/) <br>
 [Descrever estatísticas de espera](https://docs.microsoft.com/pt-br/learn/modules/evaluate-performance-improvements/2-describe-wait-statistics) <br>
 [Wait Types mais comuns!](https://www.dbaonboarding.com.br/post/wait-types-mais-comuns) <br>
-[Analises de statisticas do banco](https://encurtador.com.br/oXhbv) <br>
+[Analises de statisticas do banco](https://encurtador.com.br/oXhbv) - [[TOP]]<br>
 
