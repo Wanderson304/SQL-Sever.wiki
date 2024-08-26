@@ -1,7 +1,8 @@
 **Sites e Blogs relacionados a SQL Server** 
 
-[SQL Server Expert](https://www.youtube.com/@prof-landrySQLServerExpert/playlists) - [[MUITO TOP]]<br>
 [Mssqltips - Site](https://www.mssqltips.com/sql-server-dba-resources/) - [[MUITO TOP]]<br>
+[SQL Server Expert](https://www.youtube.com/@prof-landrySQLServerExpert/playlists) - [[MUITO TOP]]<br>
+
 [Fabricio Lima](https://www.fabriciolima.net/blog/)<br>
 [Blog Fabiano](https://blogfabiano.com/)<br>
 [Iniciativa DBA](https://www.youtube.com/@iniciativadba) - Videos TOP<br>
