@@ -24,6 +24,7 @@
 [SQL Server Backup and Restore](https://www.red-gate.com/library/sql-server-backup-and-restore) <br>
 [Backup II](https://www.tutorialgateway.org/backup-sql-database/) <br>
 [Exibir histórico debackups](https://www.mssqltips.com/sqlservertip/1601/script-to-retrieve-sql-server-database-backup-history-and-no-backups/) <br>
+[Attach/Detach](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/learn/lecture/8432736#overview) <br>
 
 **Backup no Account Storage**
 
