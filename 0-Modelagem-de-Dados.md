@@ -5,7 +5,6 @@
 0 - [Introdução à Álgebra Relacional](https://www.youtube.com/watch?v=bxiBgCGtEfw&list=PLdoTFRH60cIDTo_-mZvnuwg_uJeMbu6ZP) <br>
 0 - [Design de banco de dados relacionais e modelagem de dados](https://www.udemy.com/course/design-de-banco-de-dados-relacionais-e-modelagem-de-dados/?couponCode=SKILLS4SALEA) <br>
 
-0 - [Curso Análise de Dados](https://www.youtube.com/playlist?list=PLo04OWzokNVAzXqz-6mkrTdmpZWO5_CTX) <br>
 0 - [Modelagem Conceitual - Exemplo](https://www.youtube.com/watch?v=BzQ7kkTZVIo) <br>
 1 - [Modelagem MUltidimencional](https://www.youtube.com/watch?v=kO1crbxfjmY&list=PLqSr0qZuS30owfDm7hgyb2vFlmeYindUo)<br>
 2 - [Formação Modelagem de dados](https://www.alura.com.br/formacao-modelagem-dados) <br>
