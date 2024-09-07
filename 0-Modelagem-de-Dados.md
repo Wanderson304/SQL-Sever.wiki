@@ -8,6 +8,7 @@
 0 - [Modelagem Conceitual - Exemplo](https://www.youtube.com/watch?v=BzQ7kkTZVIo) <br>
 1 - [Modelagem MUltidimencional](https://www.youtube.com/watch?v=kO1crbxfjmY&list=PLqSr0qZuS30owfDm7hgyb2vFlmeYindUo)<br>
 2 - [Formação Modelagem de dados](https://www.alura.com.br/formacao-modelagem-dados) <br>
+3 - [Modelagem de banco de Dados - 2023](https://www.youtube.com/watch?v=SLDNQrJOX78&list=PL3JRjVnXiTBZ2EMkni7hyqdr-JChtVIwB&index=1) - [[PROJETO FINAL]] <br>
 
 Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/0-Modelagem-de-Dados) <br>
 
