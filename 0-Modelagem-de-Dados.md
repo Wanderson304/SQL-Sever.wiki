@@ -19,6 +19,7 @@ Associado a [Modelagem de Dados BI](https://github.com/Wanderson304/BI-Plataform
 [MODELAGEM DE DADOS – TEORIA E PRÁTICA](https://www.cin.ufpe.br/~rrbs/pronatec/Introdu%C3%A7%C3%A3o%20a%20Modelagem%20de%20Dados.pdf]) <br>
 [Modelagem de banco de Dados - 2016](https://www.youtube.com/watch?v=vCVsr_avu0Y&list=PL3JRjVnXiTBb-qG3A9l4kTT6QON4rYeiN) - [[Videos para consultas]]<br>
 [Modelagem de banco de Dados - 2023](https://www.youtube.com/watch?v=SLDNQrJOX78&list=PL3JRjVnXiTBZ2EMkni7hyqdr-JChtVIwB&index=1) - [[Videos para consultas]]<br>
+[Modelagem de banco de Dados - 2024](https://www.youtube.com/watch?v=Kd1yqYjylCg) - [[Videos para consultas]]<br>
 [Normalização de Dados em Bancos de Dados (1FN, 2FN, 3FN)](https://www.youtube.com/watch?v=TOFZQ5wm1UI) <br>
 
 **Projetos**
