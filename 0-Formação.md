@@ -75,6 +75,7 @@ Associado a [**Gestão de Operação de Banco de Dados**](https://github.com/Wan
 [HADR | Módulos 4 e 5: Always ON Availability Groups​ - Teoria e Prática](https://cursos.powertuning.com.br/course?courseid=mdulos-04-e-05-hadr-alwayson-availability-groups-teoria-e-pratica) <br>
 [Curso SQL Expert](https://sqlserver-expert.com.br/dba-v001?utm_campaign=adm&utm_source=%5BTD-PAGO%5D-facebookads-Facebook_Desktop_Feed&utm_medium=%5BADM%5D+%5BCBO%5D+Vendas+Remarketing&utm_content=%5BADM%5D+%5BCBO%5D+%5BVIDEO%5D+Bonus&utm_term=ADI+RM004+-+Bonus+Lives&campaign-id=120211505093570345&adset-id=120211737791190345&ad-id=120211892654430345&sck=adm%7Cmeta&utm_id=120211505093570345&fbclid=IwY2xjawE6U4BleHRuA2FlbQEwAAEdyLgujBWwU30I7eJev5s0XPB48FFCUFP6cgz4UtyKWQybDPT80465NUGB_aem_vfh3YxQcLaS6aj_2NgKuDA) <br>
 
+Avance para [BACKUP](https://github.com/Wanderson304/SQL-Sever/wiki/4-Backup) <br>
 
 
 
