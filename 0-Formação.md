@@ -2,6 +2,7 @@
 **Treinamentos**
 
 0.0 - [Banco de dados Expert: Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/)  - Aula 107 - ... <br>
+0.1 - [Administração SQL Server](https://www.youtube.com/playlist?list=PLFJZoKXyt7iZ3KgABkEGhJt5KVqy-FbRP) <br>
 
 - **MTA Prova 98-364 Database Fundamentals**.
 
