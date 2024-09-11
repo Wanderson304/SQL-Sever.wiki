@@ -17,6 +17,8 @@ Associado a [T-SQL/Tunning-e-Performance](https://github.com/Wanderson304/T-SQL/
 [SQL Server – Como gerar um histórico de deadlocks para análise de falhas em rotinas](https://www.dirceuresende.com/blog/sql-server-como-gerar-um-monitoramento-de-historico-de-deadlocks-para-analise-de-falhas-em-rotinas/) <br>
 [SQL Server – Utilizando a SP WhoIsActive para identificar Locks, Blocks, Queries Lentas, Queries em Execução e muito mais](https://www.dirceuresende.com/blog/sql-server-utilizando-a-sp-whoisactive-para-identificar-locks-blocks-queries-lentas-queries-em-execucao-e-muito-mais/) <br>
 [SQL Server – Query para retornar as consultas em execução (sp_WhoIsActive sem consumir TempDB)](https://www.dirceuresende.com/blog/sql-server-query-para-retornar-as-sessoes-ativas-sp_whoisactive-sem-consumir-tempdb/) <br>
+[Como Otimizar Consultas com Query Store no SQL Server](https://www.youtube.com/watch?v=lZl0_WtklVU) <br>
+[Query Tuning - Parte 1](https://www.youtube.com/playlist?list=PLFJZoKXyt7iaom2mmmhb2z2us-s0XXAmt) <br>
 
 [Curso MS SQL Server Profiler Basics](https://www.youtube.com/watch?v=mJ8Dyv4Uk6E&list=PLlsB_pZhdsl6zTdUVt0ofFuMsrEN0wK3f) <br>
 
