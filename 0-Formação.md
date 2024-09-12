@@ -4,6 +4,7 @@
 0.0 - [Banco de dados Expert: Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/)  - Aula 109 - ... <br>
 0.1 - [Query Tuning - Parte 1](https://www.youtube.com/playlist?list=PLFJZoKXyt7iaom2mmmhb2z2us-s0XXAmt) <br>
 0.2 - [Administração SQL Server](https://www.youtube.com/playlist?list=PLFJZoKXyt7iZ3KgABkEGhJt5KVqy-FbRP) <br>
+0.3 - [LIVES Semanais](https://www.youtube.com/playlist?list=PLFJZoKXyt7ibVCgV1GKpnrl97u1-JhbI8) - [[Maratonar]] <br>
 
 - **MTA Prova 98-364 Database Fundamentals**.
 
