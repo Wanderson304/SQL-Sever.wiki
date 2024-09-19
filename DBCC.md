@@ -1,7 +1,6 @@
 **DBCC**
 
 [Doc DBCC - Manutenção](https://docs.microsoft.com/pt-br/sql/t-sql/database-console-commands/database-console-commands?view=sql-server-ver15) <br>
-[hallengren](https://ola.hallengren.com ) - Site com dicas e jobs de manutenção - Dica Vitor - [[TOP]]<br>
 
 Associado a [Manutenção](https://github.com/Wanderson304/SQL-Sever/wiki/9.8-Manuten%C3%A7%C3%A3o) <br>
 
