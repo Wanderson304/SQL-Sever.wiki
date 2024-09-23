@@ -1,7 +1,7 @@
 **Modelagem**
 
 0 - [Série Projeto de Modelagem de Banco de Dados](https://www.youtube.com/watch?v=5V3_0jxU4rU&list=PLpdAy0tYrnKyFfN5dlviVb6D65rpJK5Jw) - OK<br>
-0 - [Modelagem de Dados](https://www.youtube.com/watch?v=Q_KTYFgvu1s&list=PLucm8g_ezqNoNHU8tjVeHmRGBFnjDIlxD) - [[Curso Base]] - Aula 10 - 00:00 <br>
+0 - [Modelagem de Dados](https://www.youtube.com/watch?v=Q_KTYFgvu1s&list=PLucm8g_ezqNoNHU8tjVeHmRGBFnjDIlxD) - [[Curso Base]] - Aula 11 - 00:00 <br>
 0 - [Introdução à Álgebra Relacional](https://www.youtube.com/watch?v=bxiBgCGtEfw&list=PLdoTFRH60cIDTo_-mZvnuwg_uJeMbu6ZP) <br>
 0 - [Design de banco de dados relacionais e modelagem de dados](https://www.udemy.com/course/design-de-banco-de-dados-relacionais-e-modelagem-de-dados/?couponCode=SKILLS4SALEA) <br>
 
