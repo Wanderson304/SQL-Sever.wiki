@@ -7,4 +7,5 @@
 
 0 - [Automatizar tarefas no SQL Server](https://docs.microsoft.com/pt-br/learn/paths/automate-tasks-sql-server/) <br>
 1 - [Criando Jobs e Alertas com SQL Server Agent.](https://www.udemy.com/course/sqlserverjobsandalerts/) <br>
+2 - [Usando SQL Agent](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/learn/lecture/8432888#overview) <br>
 
