@@ -80,7 +80,10 @@ Associado a [**Gestão de Operação de Banco de Dados**](https://github.com/Wan
 
 Avance para [BACKUP](https://github.com/Wanderson304/SQL-Sever/wiki/4-Backup) <br>
 
+**Consultas**
 
+[Tech Brothers](https://www.techbrothersit.com/) - [[Vários tutorias]]<br>
+[Vários tutorias T-SQL](https://www.mssqltips.com/sqlservertutorial/160/sql-server-stored-procedure-tutorial/#) - [[Veja a aba T-SQL]] <br>
 
 
 
