@@ -9,5 +9,4 @@
 
 **Outros**
 
-[]() <br>
-[]() <br>
+[Funções de nível de servidor](https://learn.microsoft.com/pt-br/sql/relational-databases/security/authentication-access/server-level-roles?view=sql-server-ver16) - Muito importante<br>
