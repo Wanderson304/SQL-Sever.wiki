@@ -1,6 +1,6 @@
 **Gestão de acesso**
 
-[Doc Permissões (Mecanismo de Banco de Dados)](https://docs.microsoft.com/pt-br/sql/relational-databases/security/permissions-database-engine?view=sql-server-ver15) <br>
+[Doc gestão de acesso](https://learn.microsoft.com/pt-br/sql/relational-databases/security/authentication-access/getting-started-with-database-engine-permissions?view=sql-server-ver15) <br>
 
 [Gestão de usuário 1](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/learn/lecture/8432924#overview) <br>
 [Gestão de usuário 2](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/learn/lecture/8432928#overview) <br>
