@@ -13,6 +13,8 @@
 
 **Outros:**
 
+[Funções de nível de servidor](https://learn.microsoft.com/pt-br/sql/relational-databases/security/authentication-access/server-level-roles?view=sql-server-ver16) - [[Muito importante]]<br>
+
 Forçar mapeamento/consertar mapeamento:
 
 use [Banco] <br>
@@ -36,7 +38,3 @@ EXEC SP_ADDROLEMEMBER 'DB_DATAWRITER', 'USUARIO'
 
 Se quiser ver melhor isso na parte gráfica, pode consultar dentro do "Object Explorer" a guia "Security", dentro dela clique em "Login", botão direito em "sa", "Properties", escolha a guia "User Mapping". Aqui você verá as roles do SQL Server pra cada usuário. Caso queira saber o que dá direito a cada role procure no SQL Server Books Online.
 
-
-**Outros**
-
-[Funções de nível de servidor](https://learn.microsoft.com/pt-br/sql/relational-databases/security/authentication-access/server-level-roles?view=sql-server-ver16) - [[Muito importante]]<br>
