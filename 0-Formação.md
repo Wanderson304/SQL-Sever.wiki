@@ -1,6 +1,9 @@
 
 **Treinamentos**
 
+Associado a [**Gestão de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
+
+
 0.0 - [Banco de dados Expert: Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/)  - Aula 121 - 07:00 <br>
 0.1 - [SQL Server – Introdução ao estudo de Performance Tuning](https://dirceuresende.com/blog/sql-server-introducao-ao-estudo-de-performance-tuning/) <br>
 0.1 - [Query Tuning - Parte 1](https://www.youtube.com/playlist?list=PLFJZoKXyt7iaom2mmmhb2z2us-s0XXAmt) <br>
@@ -12,8 +15,6 @@
 **Obs:** Caso queira aprender mais sobre T-SQL [CLIQUE AQUI](https://github.com/Wanderson304/T-SQL/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
 **Obs:** _Siga os cursos abaixo após ler toda a [documentação](https://github.com/Wanderson304/SQL-Sever/wiki/0-Documenta%C3%A7%C3%A3o)_.
-
-Associado a [**Gestão de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
 
 ============================================================================= <br>
 
