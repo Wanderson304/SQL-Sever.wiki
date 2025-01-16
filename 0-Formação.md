@@ -4,7 +4,7 @@
 Associado a [**Gestão de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
 
 
-0.0 - [Banco de dados Expert: Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/)  - Aula 121 - 07:00 <br>
+0.0 - [Banco de dados Expert: Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/)  - OK <br>
 0.1 - [SQL Server – Introdução ao estudo de Performance Tuning](https://dirceuresende.com/blog/sql-server-introducao-ao-estudo-de-performance-tuning/) <br>
 0.1 - [Query Tuning - Parte 1](https://www.youtube.com/playlist?list=PLFJZoKXyt7iaom2mmmhb2z2us-s0XXAmt) <br>
 0.2 - [Administração SQL Server](https://www.youtube.com/playlist?list=PLFJZoKXyt7iZ3KgABkEGhJt5KVqy-FbRP) <br>
