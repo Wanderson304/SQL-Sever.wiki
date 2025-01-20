@@ -12,3 +12,4 @@
 [Falha no login - Erro 18456](https://www.liquidweb.com/kb/troubleshooting-microsoft-sql-server-error-18456-login-failed-user/) <br>
 [Falha no login - Erro 18456](https://www.getfishtank.com/blog/login-failed-error-18456) - [[Solução 2]] <br>
 [Falha ao brir  15404 (Database Diagrams](https://www.youtube.com/watch?v=rzthmKbCRYc) <br>
+[Erro do SQL Server: 15007, Gravidade: 16. '%s' não é um login válido ou você não tem permissão](https://sqlserver-dba.co.uk/sql-server/sql-server-error-15007-severity-16-s-is-not-a-valid.html#google_vignette) <br>
