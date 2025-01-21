@@ -2,6 +2,9 @@
 
 Associado a [T-SQL/Tunning-e-Performance](https://github.com/Wanderson304/T-SQL/wiki/Tunning-e-Performance) <br>
 
+0.1 - [SQL Server – Introdução ao estudo de Performance Tuning](https://dirceuresende.com/blog/sql-server-introducao-ao-estudo-de-performance-tuning/) <br>
+0.2 - [Query Tuning - Parte 1](https://www.youtube.com/playlist?list=PLFJZoKXyt7iaom2mmmhb2z2us-s0XXAmt) <br>
+
 [O SQL Server é extremamente rápido. Você que não sabe usar! | ](https://www.youtube.com/watch?v=D_MkoajzVUg&list=PLAbYWcQD84aPp3SzYGiEOa9tOl2ShTL2y&index=1) <br>
 [5 Dicas para Ler o Plano de Execução do SQL Server no SSMS](https://sqlcrespi.com/2020/04/06/5-dicas-para-ler-o-plano-de-execucao-do-sql-server-no-ssms/) <br>
 [MAXDOP – SQL Server](http://blog.dbaacademy.com.br/maxdop-sql-server/) <br>
