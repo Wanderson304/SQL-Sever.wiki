@@ -1,5 +1,6 @@
-
 **Monitoramento**
+
+[Doc monitoramento](https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitor-and-tune-for-performance?view=sql-server-ver16) <br>
 
 [ como criar 40 Alertas para monitorar seu SQL Server](https://www.fabriciolima.net/blog/2019/09/22/passo-a-passo-de-como-criar-40-alertas-para-monitorar-seu-sql-server/) <br>
 [Monitoramento no SQL Server o que fazer](https://www.youtube.com/watch?v=GFAGJnKgk8U)<br>
