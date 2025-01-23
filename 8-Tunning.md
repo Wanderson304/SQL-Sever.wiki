@@ -16,6 +16,9 @@ Associado a [T-SQL/Tunning-e-Performance](https://github.com/Wanderson304/T-SQL/
 
 [SQL Server – Como identificar uma query lenta ou “pesada” no seu banco de dados](https://dirceuresende.com/blog/sql-server-como-identificar-uma-query-lenta-ou-pesada-no-seu-banco-de-dados/) - Explicação sobre tipos de espera [[TOP]]<br>
 [SQL Server – Como identificar e coletar informações de consultas demoradas utilizando Extended Events (XE)](https://imasters.com.br/banco-de-dados/sql-server-como-identificar-e-coletar-informacoes-de-consultas-demoradas-utilizando-extended-events-xe) <br>
+[
+[Ajuste de desempenho do SQL Server usando estatísticas de espera: um guia para iniciantes](https://www.sqlskills.com/help/sql-server-performance-tuning-using-wait-statistics/) - [[TOP]]<br>
+
 [SQL Server – Como identificar locks, blocks e sessões bloqueadoras](https://www.dirceuresende.com/blog/sql-server-como-identificar-locks-blocks-e-sessoes-bloqueadoras/) <br>
 [SQL Server – Como criar um alerta por e-mail de locks e sessões bloqueadas na instância utilizando DMV’s](https://www.dirceuresende.com/blog/sql-server-como-criar-um-alerta-por-e-mail-de-locks-e-sessoes-bloqueadas-na-instancia-utilizando-dmvs/) <br>
 [SQL Server – Como gerar um histórico de deadlocks para análise de falhas em rotinas](https://www.dirceuresende.com/blog/sql-server-como-gerar-um-monitoramento-de-historico-de-deadlocks-para-analise-de-falhas-em-rotinas/) <br>
