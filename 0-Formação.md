@@ -5,7 +5,7 @@ Associado a [**Gestão de Operação de Banco de Dados**](https://github.com/Wan
 
 
 0.0 - [Banco de dados Expert: Administração.](https://www.udemy.com/course/banco-de-dados-conceitos-linguagem-sql-e-administracao/)  - OK <br>
-0.1 - [SQL Server – Introdução ao estudo de Performance Tuning](https://dirceuresende.com/blog/sql-server-introducao-ao-estudo-de-performance-tuning/) - Parte 3 - ...  <br>
+0.1 - [SQL Server – Introdução ao estudo de Performance Tuning](https://dirceuresende.com/blog/sql-server-introducao-ao-estudo-de-performance-tuning/) - Parte 4 - ...  <br>
 0.1 - [Query Tuning - Parte 1](https://www.youtube.com/playlist?list=PLFJZoKXyt7iaom2mmmhb2z2us-s0XXAmt) <br>
 0.2 - [Administração SQL Server](https://www.youtube.com/playlist?list=PLFJZoKXyt7iZ3KgABkEGhJt5KVqy-FbRP) <br>
 0.3 - [LIVES Semanais](https://www.youtube.com/playlist?list=PLFJZoKXyt7ibVCgV1GKpnrl97u1-JhbI8) - [[Maratonar]] <br>
