@@ -9,7 +9,7 @@
 [Vitor Fava](https://vfava.wordpress.com/)<br>
 [Dirceu Resende](https://en.dirceuresende.com/) - Tente consumir todo o Blog<br>
 [Sqlshack](https://www.sqlshack.com/) <br>
-[Ajuste de desempenho do SQL Server usando estatísticas de espera: um guia para iniciantes](https://www.sqlskills.com/help/sql-server-performance-tuning-using-wait-statistics/) - [[TOP]]<br>
+[SQL Skills](https://www.sqlskills.com/) - [[TOP]] <br>
 
 [banco de Dados de Exemplo](https://docs.microsoft.com/pt-br/sql/samples/adventureworks-install-configure?view=sql-server-ver15) <br>
 [Blog Paul Randal](https://www.sqlskills.com/blogs/paul/category/sql101/) - MVP Internacional<br>
