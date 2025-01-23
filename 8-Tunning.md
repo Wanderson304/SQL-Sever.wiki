@@ -14,7 +14,7 @@ Associado a [T-SQL/Tunning-e-Performance](https://github.com/Wanderson304/T-SQL/
 [Performance overhead of tracing with Extended Event targets vs SQL Trace under CPU Load](http://andreas-wolter.com/en/performance-overhead-of-tracing-with-extended-event-targets-vs-sql-trace-under-cpu-load/) <br>
 [Measuring “Observer Overhead” of SQL Trace vs. Extended Events](https://sqlperformance.com/2012/10/sql-trace/observer-overhead-trace-extended-events) <br>
 
-[QL Server – Como identificar uma query lenta ou “pesada” no seu banco de dados](https://dirceuresende.com/blog/sql-server-como-identificar-uma-query-lenta-ou-pesada-no-seu-banco-de-dados/) - [[TOP]]<br>
+[SQL Server – Como identificar uma query lenta ou “pesada” no seu banco de dados](https://dirceuresende.com/blog/sql-server-como-identificar-uma-query-lenta-ou-pesada-no-seu-banco-de-dados/) - Explicação sobre tipos de espera [[TOP]]<br>
 [SQL Server – Como identificar e coletar informações de consultas demoradas utilizando Extended Events (XE)](https://imasters.com.br/banco-de-dados/sql-server-como-identificar-e-coletar-informacoes-de-consultas-demoradas-utilizando-extended-events-xe) <br>
 [SQL Server – Como identificar locks, blocks e sessões bloqueadoras](https://www.dirceuresende.com/blog/sql-server-como-identificar-locks-blocks-e-sessoes-bloqueadoras/) <br>
 [SQL Server – Como criar um alerta por e-mail de locks e sessões bloqueadas na instância utilizando DMV’s](https://www.dirceuresende.com/blog/sql-server-como-criar-um-alerta-por-e-mail-de-locks-e-sessoes-bloqueadas-na-instancia-utilizando-dmvs/) <br>
