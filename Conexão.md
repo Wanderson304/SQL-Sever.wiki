@@ -10,3 +10,4 @@
 
 [Como configurar Conexão Remota no SQL Server 2005/2008/2008R2/2012](https://suporte.softwell.com.br/Manual/MakerStudio/dicas_e_truques/banco_de_dados/como_configurar_conexao_remota_sqlserver2005.htm) - [[Top]] <br>
 [Habilitando a conexão remota no SQL Server](http://www.sqlfromhell.com/habilitando-a-conexao-remota-no-sql-server/) <br>
+[How to check active connections on your MS-SQL Database ?](https://manage.accuwebhosting.com/knowledgebase/3418/How-to-check-active-connections-on-your-MS-SQL-Database-.html) - [[TOP]]<br>
