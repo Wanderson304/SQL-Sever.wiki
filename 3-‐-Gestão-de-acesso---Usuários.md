@@ -10,6 +10,7 @@
 [Administrando o controle de acesso no SQL Server](https://www.devmedia.com.br/administrando-o-controle-de-acesso-no-sql-server/31602) <br>
 [Login e Permissões - Permissões no SQL Server 2008 R2](https://www.devmedia.com.br/login-e-permissoes-permissoes-no-sql-server-2008-r2/24180) <br>
 [SQL Server – Como ocultar os databases para usuários não autorizados](https://www.dirceuresende.com/blog/sql-server-como-ocultar-os-databases-para-usuarios-nao-autorizados/) <br>
+[AZURE SQL - Autenticação SQL Azure sem Senha - Managed Identity](https://www.youtube.com/watch?v=GDiGylsGTFk) <br>
 
 **Outros:**
 
