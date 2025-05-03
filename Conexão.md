@@ -12,3 +12,15 @@
 [Habilitando a conexão remota no SQL Server](http://www.sqlfromhell.com/habilitando-a-conexao-remota-no-sql-server/) <br>
 [How to check active connections on your MS-SQL Database ?](https://manage.accuwebhosting.com/knowledgebase/3418/How-to-check-active-connections-on-your-MS-SQL-Database-.html) - [[TOP]]<br>
 [How to check active connections on your MS-SQL Database  - II ](https://stackoverflow.com/questions/1248423/how-do-i-see-active-sql-server-connections) - [[TOP]]<br>
+
+Habilitar conexão remota no SQL Server
+
+Passo 01: Habilitar protocolos Namids Paips e tcp
+
+![image](https://github.com/user-attachments/assets/47a366b4-bd86-4739-abc9-ac487db4e3ec)
+
+Passo 02: Configurar conexão remota por meio da aporta 1433, no protocolo TCP
+
+![image](https://github.com/user-attachments/assets/9b918755-7f0c-4466-bde1-d62222f683e7)
+
+
