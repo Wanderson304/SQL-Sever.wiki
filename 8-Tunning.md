@@ -25,6 +25,7 @@ Associado a [T-SQL/Tunning-e-Performance](https://github.com/Wanderson304/T-SQL/
 [SQL Server – Query para retornar as consultas em execução (sp_WhoIsActive sem consumir TempDB)](https://www.dirceuresende.com/blog/sql-server-query-para-retornar-as-sessoes-ativas-sp_whoisactive-sem-consumir-tempdb/) <br>
 [Como Otimizar Consultas com Query Store no SQL Server](https://www.youtube.com/watch?v=lZl0_WtklVU) <br>
 [Curso MS SQL Server Profiler Basics](https://www.youtube.com/watch?v=mJ8Dyv4Uk6E&list=PLlsB_pZhdsl6zTdUVt0ofFuMsrEN0wK3f) <br>
+[SQL Server – Como identificar e coletar informações de consultas demoradas utilizando Extended Events (XE)](https://dirceuresende.com/blog/sql-server-como-identificar-e-coletar-informacoes-de-consultas-demoradas-utilizando-extended-events-xe/) - [[TOP]] <br>
 
 **Índices**
 
