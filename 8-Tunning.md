@@ -39,3 +39,7 @@ Associado a [T-SQL/Tunning-e-Performance](https://github.com/Wanderson304/T-SQL/
 [Wait Types mais comuns!](https://www.dbaonboarding.com.br/post/wait-types-mais-comuns) <br>
 [Analises de statisticas do banco](https://encurtador.com.br/oXhbv) - [[TOP]]<br>
 [SQL Server – Query para retornar as consultas em execução (sp_WhoIsActive sem consumir TempDB)](https://dirceuresende.com/blog/sql-server-query-para-retornar-as-sessoes-ativas-sp_whoisactive-sem-consumir-tempdb/) - [[TOP]]<br>
+
+*Dicas**
+
+[View Indexada como Recurso de Tuning](https://www.youtube.com/watch?v=6SvlbYEvBSU&list=PLFJZoKXyt7iaom2mmmhb2z2us-s0XXAmt&index=4) <br>
