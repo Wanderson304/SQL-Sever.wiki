@@ -9,7 +9,7 @@
 [Unable to access sql server configuration manager](https://stackoverflow.com/questions/10462050/unable-to-access-sql-server-configuration-manager) <br>
 [Why did a network-related or instance-specific error occur while establishing a connection to SQL Server?](https://stackoverflow.com/questions/1391503/why-did-a-network-related-or-instance-specific-error-occur-while-establishing-a) <br>
 [Configure the Windows Firewall to Allow SQL Server Access](https://docs.microsoft.com/pt-br/sql/sql-server/install/configure-the-windows-firewall-to-allow-sql-server-access?view=sql-server-ver15) <br>
-[Banco exibe status restore... / restaurando](https://social.technet.microsoft.com/Forums/pt-BR/d0e96cfa-7f45-4fb0-aff7-39f256bf5219/restore-no-finaliza?forum=sqlserver2005pt) <br>
+[Banco exibe status restore... / restaurando](https://stackoverflow.com/questions/520967/database-stuck-in-restoring-state) <br>
 [Falha no login - Erro 18456](https://www.liquidweb.com/kb/troubleshooting-microsoft-sql-server-error-18456-login-failed-user/) <br>
 [Falha no login - Erro 18456](https://www.getfishtank.com/blog/login-failed-error-18456) - [[Solução 2]] <br>
 [Falha ao brir  15404 (Database Diagrams](https://www.youtube.com/watch?v=rzthmKbCRYc) <br>
