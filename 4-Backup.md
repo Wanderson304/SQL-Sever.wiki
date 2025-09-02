@@ -13,6 +13,7 @@
 [Estratégias de Backup e Recuperação de Desastres na AWS](https://www.youtube.com/watch?v=eaq4zfB3FQ4) <br>
 [Backup 1a Parte - Tipos de Backup | SQL Server Expert](https://www.youtube.com/watch?v=28OLygotoIY&list=PLFJZoKXyt7iZ3KgABkEGhJt5KVqy-FbRP&index=2) <br>
 [Backup 2a Parte - Aprendendo a fazer Backup na prática | SQL Server Expert](https://www.youtube.com/watch?v=sHsnjd78xUM&list=PLFJZoKXyt7iZ3KgABkEGhJt5KVqy-FbRP&index=4) <br>
+[Agendando Backup | SQL Server Expert](https://www.youtube.com/watch?v=JVdDwX017ME&list=PLFJZoKXyt7iZ3KgABkEGhJt5KVqy-FbRP&index=4) <br>
 
 **Outros**
 
