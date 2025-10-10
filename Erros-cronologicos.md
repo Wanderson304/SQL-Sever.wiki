@@ -16,3 +16,4 @@
 [Erro do SQL Server: 15007, Gravidade: 16. '%s' não é um login válido ou você não tem permissão](https://sqlserver-dba.co.uk/sql-server/sql-server-error-15007-severity-16-s-is-not-a-valid.html#google_vignette) <br>
 [Microsoft.Data.SqlClient.SqlError: The operating system returned the error '5(Access is denied.)' while attempting 'RestoreContainer::ValidateTargetForCreation' on 'C:\Program Files\Microsoft SQL](https://stackoverflow.com/questions/7031792/sql-server-restore-error-access-is-denied) - [[TOP]] <br>
 [Como resolver o conflito de agrupamento e verificar agrupamento no SQL Server](http://www.ashishblog.com/how-to-resolve-the-collation-conflict-and-how-to-check-collate-in-sql-server/) <br>
+[SQL-Server: Error - Exclusive access could not be obtained because the database is in use](https://stackoverflow.com/questions/22209499/sql-server-error-exclusive-access-could-not-be-obtained-because-the-database)  <br>
